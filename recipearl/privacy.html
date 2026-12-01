@@ -51,7 +51,7 @@
 <header>
   <p class="brand">Lippy Robotics Labs</p>
   <h1>Recipearl Privacy Policy</h1>
-  <p class="updated">Last updated: November 23, 2026</p>
+  <p class="updated">Last updated: December 1, 2026</p>
 </header>
 
 <p>This Privacy Policy explains how the <strong>Recipearl</strong> recipe app for Android ("the app") handles your information. The app is made by Patrick Evan Lippy, Lippy Robotics Labs ("we", "us").</p>
@@ -59,9 +59,9 @@
 <section class="summary" aria-labelledby="short">
   <h2 id="short">The short version</h2>
   <ul>
-    <li><strong>Lippy Robotics Labs has no servers and never receives your recipes.</strong> There are no user accounts, no ads, no analytics and no tracking.</li>
+    <li><strong>Lippy Robotics Labs has no servers and never receives your recipes.</strong> Recipearl itself does not collect personal data. There are no user accounts and no ads, and Recipearl adds no analytics or tracking of its own.</li>
     <li>Your recipes, photos, notes and shopping list are stored <strong>only on your phone</strong>, in the app's private storage.</li>
-    <li>The app goes online <strong>only</strong> to read a recipe web page that you choose to save, and its photo. Nothing about you or your recipes is uploaded.</li>
+    <li>The app uses the internet <strong>only</strong> to read recipe websites you choose, to check purchases with Google Play, and for the ML Kit information described in <a href="#photo">Read from Photo</a>. Your recipes are never uploaded.</li>
     <li>Backups are saved only where <strong>you</strong> choose.</li>
   </ul>
 </section>
@@ -76,13 +76,15 @@
     <tr><td data-label="Information">The web address a recipe came from</td><td data-label="Why the app needs it">To show where it came from and to spot duplicates</td><td data-label="Where it is sent">Not sent</td></tr>
     <tr><td data-label="Information">Recipe photos</td><td data-label="Why the app needs it">To show a photo with the recipe</td><td data-label="Where it is sent">Not sent</td></tr>
     <tr><td data-label="Information">Your shopping list</td><td data-label="Why the app needs it">To keep your list</td><td data-label="Where it is sent">Not sent</td></tr>
+    <tr><td data-label="Information">Your settings (light/dark, keep screen on while cooking)</td><td data-label="Why the app needs it">To remember your choices</td><td data-label="Where it is sent">Not sent</td></tr>
+    <tr><td data-label="Information">Confirmed Google Play purchases: product name, purchase time, whether it was acknowledged, when it was last checked, and a scrambled fingerprint of the purchase code (not the code itself)</td><td data-label="Why the app needs it">To show your membership</td><td data-label="Where it is sent">Not sent. Kept in a private app setting, not in backups; Google Play restores it after reinstalling.</td></tr>
     <tr><td data-label="Information">Recently Deleted recipes and the previous version of an edited recipe</td><td data-label="Why the app needs it">So you can restore a deleted recipe or undo your last edit</td><td data-label="Where it is sent">Not sent</td></tr>
     <tr><td data-label="Information">A "fingerprint" of each imported recipe (a short code made from its ingredients and steps)</td><td data-label="Why the app needs it">To warn you before saving a recipe you already have</td><td data-label="Where it is sent">Not sent</td></tr>
     <tr><td data-label="Information">A problem report, only if the app closes unexpectedly: the time, app version, phone model, Android version and technical error details (no recipes)</td><td data-label="Why the app needs it">So you can choose to send it to us to help fix the problem</td><td data-label="Where it is sent">Not sent by the app. You can copy it and send it to us yourself.</td></tr>
   </tbody>
 </table>
 </div>
-<p>The app does not ask for or use your location, contacts, camera, microphone, photo library, calendar or any advertising ID. Its only permission is internet access, used as described below.</p>
+<p>The app does not ask for or use your location, contacts, microphone, calendar or any advertising ID. It never asks for permission to use your camera or photo library: when you choose to take or pick a photo, your phone's own camera or photo picker gives the app only that one photo. Its permissions are internet access, used as described below; Google Play billing, used to check purchases; the Clock permission, used only to start a cooking timer when you ask for one; and network status, used only to tell you when your phone is offline while checking purchases.</p>
 
 <h2 id="internet">Saving recipes from websites</h2>
 <p>When you share a recipe link to Recipearl, or paste one in, the app downloads that web page and the recipe's photo so it can read the recipe.</p>
@@ -106,12 +108,28 @@
   <li><strong>Text tools:</strong> when you highlight text, Android can also offer tools from other apps, such as Translate. If you choose one, that app receives the highlighted text under its own privacy terms.</li>
   <li><strong>Print / PDF:</strong> printing uses Android's print service, and the printer or PDF option you choose.</li>
   <li><strong>Sharing a link to the app</strong> uses Android's Share menu.</li>
+  <li><strong>Sharing:</strong> if you tap Share on your shopping list, or on the "reading details" of a photo, Android's Share menu opens and only the app you choose receives that text.</li>
 </ul>
 
-<h2 id="third-parties">Third parties</h2>
-<p>We never receive your recipes or personal information, and we do not sell or rent any information. The app contains no advertising, analytics or crash-reporting software. The only outside parties involved are the ones you choose to use: the recipe websites you save from, the place you save backups to, and the other apps described above.</p>
+<h2 id="photo">Read from Photo</h2>
+<p>When you choose to read a recipe from a photo, Recipearl uses Google's ML Kit text reader.</p>
 <ul>
-  <li><strong>Google Play:</strong> when you download or update the app, Google handles that under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</li>
+  <li>Your photo and the words in it are read on your phone and are <strong>never sent</strong> to us or to Google.</li>
+  <li>Small zoomed pictures of single lines, used to help you check amounts, may stay in Recipearl's private temporary storage on your phone until Android clears it, you clear Recipearl's storage, or you uninstall. No other app can see them.</li>
+  <li>ML Kit sends Google anonymous usage and performance information (such as phone model, Android version, app version and a per-installation identifier) to measure and improve the reader. This information is sent encrypted and is not shared with third parties.</li>
+  <li>Google's ML Kit terms: <a href="https://developers.google.com/ml-kit/terms" rel="noopener">developers.google.com/ml-kit/terms</a></li>
+</ul>
+
+<h2 id="community">Recipearl Community link</h2>
+<p>The More page in Recipearl has an optional link to the Recipearl Community group on Facebook. Tapping it opens Facebook or your web browser. Recipearl sends nothing to Facebook. Once you are on Facebook, Facebook's own privacy policy applies.</p>
+
+<h2 id="videos">Help videos</h2>
+<p>The Help &amp; Tutorials videos are stored inside the app and play without an internet connection. Watching them sends nothing.</p>
+
+<h2 id="third-parties">Third parties</h2>
+<p>We never receive your recipes or personal information, and we do not sell or rent any information. The app contains no advertising or crash-reporting software, and Recipearl adds no analytics of its own. The only outside parties involved are Google (for Google Play and the ML Kit text reader, described in <a href="#photo">Read from Photo</a>) and the ones you choose to use: the recipe websites you save from, the place you save backups to, and the other apps described above. When you read a recipe from a website, Recipearl opens that page like a browser would, so that website (and anything the page itself loads) can see the visit, just as if you opened it in your browser.</p>
+<ul>
+  <li><strong>Google Play:</strong> when you download or update the app, or when the app checks your purchases with Google Play, Google handles that under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</li>
   <li><strong>Our website</strong>, including this page, is hosted by GitHub Pages (GitHub, Inc.). Like any website host, GitHub handles basic connection details, such as your IP address, to deliver pages, under the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</li>
 </ul>
 
