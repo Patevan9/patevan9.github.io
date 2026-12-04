@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#fef5e4">
 <title>Recipearl</title>
-<meta name="description" content="Recipearl keeps all your favorite recipes in one place on your Android phone. Save recipes from websites, protect against duplicates, make shopping lists and back up your collection. No account, no ads, no tracking.">
+<meta name="description" content="Recipearl keeps all your favorite recipes in one place on your Android phone. Save recipes from websites, protect against duplicates, make shopping lists and back up your collection. No account and no ads.">
 <link rel="canonical" href="https://lippyroboticslabs.com/recipearl/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lippyroboticslabs.com/recipearl/">
 <meta property="og:site_name" content="Lippy Robotics Labs">
 <meta property="og:title" content="Recipearl — your recipes, safe and together">
-<meta property="og:description" content="Save recipes from websites, keep family favorites, make shopping lists. Offline, private, no account.">
+<meta property="og:description" content="Save recipes from websites, keep family favorites, make shopping lists. Your collection stays on your phone. No account, no ads.">
 <meta property="og:image" content="https://lippyroboticslabs.com/recipearl/recipearl-icon.webp">
 <link rel="icon" type="image/png" href="/recipearl/favicon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/recipearl/icon-192.png">
@@ -52,6 +52,7 @@
   .nav ul a { display: block; padding: 10px 14px; border-radius: 10px; color: var(--text); text-decoration: none; font-size: 1rem; }
   .nav ul a:hover { background: var(--bg2); }
   @media (max-width: 760px) { .nav ul li:not(.keep) { display: none; } }
+  @media (max-width: 360px) { .nav ul a { padding: 10px 8px; } }
 
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 26px; border-radius: 999px; font-weight: 700; font-size: 1.05rem; text-decoration: none; border: 2px solid transparent; }
   .btn-red { background: var(--red); color: #fff; }
@@ -83,6 +84,10 @@
 
   .note { display: flex; gap: 14px; align-items: flex-start; max-width: 760px; padding: 20px 22px; border-radius: 0 14px 14px 0; background: var(--card); border-left: 4px solid var(--green); margin-bottom: 14px; }
   .note .ico { font-size: 1.5rem; line-height: 1.2; }
+  .note-body p { margin: 0 0 10px; }
+  .note-body p:last-child { margin-bottom: 0; }
+  .note-body ul { margin: 0 0 10px; padding-left: 1.2em; }
+  .note-body li { margin-bottom: 4px; }
 
   footer { padding: 44px 0 36px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
   .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px; align-items: center; margin-bottom: 14px; }
@@ -101,7 +106,7 @@
     <a class="brand" href="#top"><img src="/recipearl/recipearl-icon.webp" alt="" width="384" height="384">Recipearl</a>
     <ul>
       <li><a href="#features">Features</a></li>
-      <li><a href="#safe">Your recipes are safe</a></li>
+      <li><a href="#safe">Keeping recipes safe</a></li>
       <li class="keep"><a href="/recipearl/privacy.html">Privacy</a></li>
       <li class="keep"><a href="/recipearl/support.html">Support</a></li>
     </ul>
@@ -115,7 +120,7 @@
       <span class="kicker">Android recipe app · by Lippy Robotics Labs</span>
       <h1>Recipearl</h1>
       <p class="tagline">All your favorite recipes, safe and together.</p>
-      <p class="body">Save recipes from your favorite websites, keep family favorites, and cook from a clear, easy-to-read page. Recipearl keeps your collection on your phone, with no account, no ads and no tracking.</p>
+      <p class="body">Save recipes from your favorite websites, keep family favorites, and cook from a clear, easy-to-read page. Recipearl keeps your collection on your phone, with no account and no ads.</p>
       <span class="status">Coming soon to Google Play</span>
       <div class="btns">
         <a class="btn btn-red" href="#features">See what it does</a>
@@ -137,7 +142,7 @@
       <li><div class="ico" aria-hidden="true">🗂️</div><strong>Organized your way</strong><span>Categories, photos, your own notes and servings, so every recipe is easy to find.</span></li>
       <li><div class="ico" aria-hidden="true">🛒</div><strong>Shopping list</strong><span>Add a recipe's ingredients to your shopping list and check them off at the store.</span></li>
       <li><div class="ico" aria-hidden="true">🖨️</div><strong>Print or save as PDF</strong><span>Print a recipe for the kitchen, or save it as a PDF to share.</span></li>
-      <li><div class="ico" aria-hidden="true">📥</div><strong>Bring your recipes along</strong><span>Import recipes you exported from another recipe app, all in one go.</span></li>
+      <li><div class="ico" aria-hidden="true">📥</div><strong>Bring your recipes along</strong><span>Import recipes from a supported recipe app's export file, all in one go.</span></li>
     </ul>
   </div>
 </section>
@@ -145,8 +150,8 @@
 <section class="sec alt" id="safe" aria-labelledby="s-title">
   <div class="wrap">
     <span class="kicker">Peace of mind</span>
-    <h2 id="s-title">Your recipes are <span>safe</span></h2>
-    <p class="lead">Losing a favorite family recipe is no fun. Recipearl is designed so that never happens by accident.</p>
+    <h2 id="s-title">Helping keep your recipes <span>safe</span></h2>
+    <p class="lead">Losing a favorite family recipe is no fun. Recipearl is designed to help prevent that.</p>
     <ul class="cards">
       <li><div class="ico" aria-hidden="true">♻️</div><strong>Recently Deleted</strong><span>Deleted recipes go to Recently Deleted first, so you can bring them back.</span></li>
       <li><div class="ico" aria-hidden="true">↩️</div><strong>Undo Last Edit</strong><span>Changed your mind? Go back to how the recipe was before.</span></li>
@@ -171,7 +176,14 @@
   <div class="wrap">
     <span class="kicker">Privacy</span>
     <h2 id="p-title">Your recipes <span>stay with you</span></h2>
-    <div class="note"><span class="ico" aria-hidden="true">🔒</span><span><b>No account, no ads, no tracking.</b> Your recipes are kept on your phone. Lippy Robotics Labs has no servers and never receives your recipes. Recipearl only goes online to read a recipe page you choose to save. <a href="/recipearl/privacy.html">Read the full privacy policy</a>.</span></div>
+    <div class="note"><span class="ico" aria-hidden="true">🔒</span><div class="note-body">
+      <p><b>No account. No ads.</b></p>
+      <p>Your recipes are stored on your phone. Lippy Robotics Labs doesn't run a server and doesn't receive your recipes.</p>
+      <p>When you read a recipe from a photo, the words are recognized right on your phone. Your photo isn't sent to us or to Google.</p>
+      <p>You decide when to back up, print or share. Some phones can also copy app data to a new phone during setup.</p>
+      <p>Recipearl uses the internet to read recipe websites you choose and to check purchases with Google Play. Google's tools inside the app also send Google some technical diagnostic information.</p>
+      <p><a href="/recipearl/privacy.html">Read the full privacy policy</a> for details.</p>
+    </div></div>
   </div>
 </section>
 </main>
