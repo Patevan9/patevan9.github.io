@@ -11,13 +11,13 @@ with Rollabop. Keep it here and unchanged unless AdMob gives a new line.
 The project websites are separate repositories and are not affected:
 
 - Rollabop: https://patevan9.github.io/rollabop-website/ (repo `rollabop-website`)
-- Lippy Robotics Labs: https://patevan9.github.io/lippyrobotics.github.io/
+- Lippy Tech Labs: https://patevan9.github.io/lippyrobotics.github.io/
 
 `.nojekyll` tells GitHub Pages to publish the files exactly as they are.
 
-## Lippy Robotics Labs homepage
+## Lippy Tech Labs homepage
 
-`index.html` and `assets/` are the Lippy Robotics Labs homepage, served at
+`index.html` and `assets/` are the Lippy Tech Labs homepage, served at
 https://patevan9.github.io/. Its source and notes live in
 `Patevan9/scout-ai-research` → `lippy-labs-website/`.
 
