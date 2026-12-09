@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#08080a">
 <meta name="robots" content="noindex">
 <title>CAPTRAZE</title>
-<meta name="description" content="CAPTRAZE: Drive. Capture. Conquer. A future multiplayer vehicle-combat and territory-control game concept from Lippy Tech Labs. For adults 18+.">
+<meta name="description" content="CAPTRAZE: Drive. Capture. Conquer. A fast arcade action game for Android in development by Lippy Tech Labs. Drive buggies, jump out to fight on foot, and capture Beacons. Red team versus Blue team. For adults 18+.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='32,2 60,18 60,46 32,62 4,46 4,18' fill='%23111' stroke='%23e3131b' stroke-width='4'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-weight='900' font-size='32' text-anchor='middle' fill='%23e3131b'%3ER%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -255,6 +255,17 @@
     .gate-box .motto { font-size: 1.2rem; letter-spacing: 0.1em; }
     .gate .btn { font-size: 1.25rem; padding: 0 16px; }
   }
+  /* =================== OVERHAUL (Dec 2026) =================== */
+  .tm.red { color: var(--red2); } .tm.blue { color: var(--blue2); }
+  .proposed.live { color: #3fe08a; border-color: rgba(63,224,138,0.5); }
+  .feats { grid-template-columns: 1fr; margin-top: 8px; }
+  .modes { grid-template-columns: repeat(3, 1fr); }
+  .mode.main { grid-column: span 2; }
+  .road { grid-template-columns: repeat(5, 1fr); }
+  .stage.done .dot { border-color: #3fe08a; color: #3fe08a; }
+  @media (max-width: 860px) { .modes { grid-template-columns: repeat(2, 1fr); } .road { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 380px) { .chain { padding: 14px 4px; gap: 1px; } .chain .link { min-width: 3px !important; } .chain .hex { width: 34px; height: 38px; font-size: 0.9rem; } .chain .node { font-size: 0.72rem !important; } }
+  @media (max-width: 600px) { .chain .node { font-size: 0.8rem; letter-spacing: 0.02em; gap: 6px; } .chain .link { min-width: 6px; } .modes { grid-template-columns: 1fr; } .mode.main { grid-column: auto; } .road { grid-template-columns: 1fr 1fr; } }
 </style>
 </head>
 <body>
@@ -296,10 +307,9 @@
     <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu">☰</button>
     <ul id="menu">
       <li><a href="#game">The Game</a></li>
-      <li><a href="#conquest">Conquest</a></li>
-      <li><a href="#maps">Maps</a></li>
-      <li><a href="#arsenal">Arsenal</a></li>
-      <li><a href="#fighters">Fighters</a></li>
+      <li><a href="#conquest">Grid Conquest</a></li>
+      <li><a href="#modes">Modes</a></li>
+      <li><a href="#comfort">Play Your Way</a></li>
       <li><a href="#roadmap">Roadmap</a></li>
     </ul>
   </nav>
@@ -307,205 +317,155 @@
 
 <main id="main">
 
-<!-- HERO -->
-<section class="hero" id="top">
-  <div class="hero-bg" role="img" aria-label="Concept art: armored combat vehicles race and fire across a battlefield toward glowing control pods"></div>
-  <div class="beams" aria-hidden="true"><div class="beam r"></div><div class="beam g"></div><div class="beam b"></div></div>
-  <span class="concept">Concept art</span>
-  <div class="wrap">
-    <div class="status">In planning &amp; design</div>
-    <h1>Capt<b>r</b>aze</h1>
-    <div class="motto-big" aria-label="Drive. Capture. Conquer."><span>Drive.</span> <span>Capture.</span> <span>Conquer.</span></div>
-    <p class="lead">A future multiplayer vehicle-combat and territory-control game, designed for mobile. Red versus Blue. Drive in hard, jump out, and hold the pod.</p>
-    <div class="btns">
-      <a class="btn btn-red" href="#conquest">See how you win</a>
-      <a class="btn btn-steel" href="#roadmap">Where we are</a>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-bg" role="img" aria-label="Concept art: armored buggies race and fire across a battlefield toward glowing Beacons"></div>
+    <div class="beams" aria-hidden="true"><div class="beam r"></div><div class="beam g"></div><div class="beam b"></div></div>
+    <span class="concept">Concept art</span>
+    <div class="wrap">
+      <div class="status">In development &middot; Early testing</div>
+      <h1>Capt<b>r</b>aze</h1>
+      <div class="motto-big" aria-label="Drive. Capture. Conquer."><span>Drive.</span> <span>Capture.</span> <span>Conquer.</span></div>
+      <p class="lead">A fast arcade action game for Android. Drive buggies, jump out at any time to fight on foot, and battle Red team <span class="tm red" aria-label="triangle">▲</span> against Blue team <span class="tm blue" aria-label="diamond">◆</span>. Playable offline against bots.</p>
+      <div class="btns">
+        <a class="btn btn-red" href="#modes">See the modes</a>
+        <a class="btn btn-steel" href="#roadmap">Where we are</a>
+      </div>
     </div>
-  </div>
-</section>
-<div class="hazard" aria-hidden="true"></div>
+  </section>
 
-<!-- THE GAME -->
-<section id="game">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="tag">The game</span>
-      <h2>Not just racing. War for territory.</h2>
-      <p>Fast vehicles get you there. Your boots win the fight. CAPTRAZE blends arcade driving with on-foot combat around glowing control pods, and the team that holds the ground takes the match.</p>
-    </div>
-    <div class="pillars">
-      <div class="pillar plate p1 reveal"><span class="num">01</span><h3>Drive</h3><p>Tear across huge arenas in fast, stunt-ready combat vehicles. Ramps, jumps and high-speed routes, with handling built for fun, not realism.</p></div>
-      <div class="pillar plate p2 reveal"><span class="num">02</span><h3>Capture</h3><p>Bail out at the pod and hold the zone. No drive-by steals: you stay, you fight, and only then does the pod turn your color.</p></div>
-      <div class="pillar plate p3 reveal"><span class="num">03</span><h3>Conquer</h3><p>Every pod you own fires a sky-high beam in your team's color. Link your territory, push the front line and break the enemy.</p></div>
-    </div>
-  </div>
-</section>
+  <div class="hazard" aria-hidden="true"></div>
 
-<!-- CONQUEST / ENERGY GRID -->
-<section class="conquest" id="conquest">
-  <div class="wrap">
-    <div class="split">
+  <!-- THE GAME -->
+  <section id="game">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">The game</span>
+        <h2>Drive in. Jump out. Fight.</h2>
+        <p>CAPTRAZE mixes arcade driving with on-foot combat. Every avatar plays the same, so skill decides the winner.</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar plate p1 reveal"><span class="num">01</span><h3>Drive</h3><p>Race across the arena in fast buggies built for fun, not realism.</p></div>
+        <div class="pillar plate p2 reveal"><span class="num">02</span><h3>Capture</h3><p>Jump out at any time, fight on foot, and take glowing Beacons for your team.</p></div>
+        <div class="pillar plate p3 reveal"><span class="num">03</span><h3>Conquer</h3><p>Red <span class="tm red" aria-hidden="true">▲</span> against Blue <span class="tm blue" aria-hidden="true">◆</span>. Out-drive and out-fight the other team to win.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRID CONQUEST -->
+  <section class="conquest" id="conquest">
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <span class="tag">Signature mode &middot; Planned</span>
+          <h2 style="font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:16px">Grid Conquest</h2>
+          <p style="color:var(--muted);font-size:1.1rem">Capture glowing Beacons linked in an Energy Grid. Build a path to the enemy base and break through.</p>
+          <ul class="list">
+            <li><b>Capture Beacons.</b> Fight for each Beacon to turn it to your team. <span class="proposed live">Working now</span></li>
+            <li><b>Stay connected.</b> Each new Beacon must connect to ones your team already holds.</li>
+            <li><b>Overdrive.</b> Link a path all the way to the enemy base to trigger Overdrive.</li>
+            <li><b>Hit the Reactor.</b> Overdrive lets your team attack the enemy Reactor.</li>
+          </ul>
+        </div>
+        <figure class="art reveal">
+          <span class="concept">Concept art</span>
+          <img src="assets/energy-grid.webp" srcset="assets/energy-grid-800.webp 800w, assets/energy-grid.webp 1600w" sizes="(max-width: 860px) 100vw, 560px" alt="Concept art: Red and Blue fighters battle across an Energy Grid linking Beacons A, B and C, each with a coloured beam" width="1600" height="937" loading="lazy">
+          <figcaption>The Energy Grid: Beacons you hold, the next one you can take, and blocked links.</figcaption>
+        </figure>
+      </div>
+
+      <div class="chain plate reveal" role="img" aria-label="Example Energy Grid: the Red Reactor links to Beacon A, which Red holds. A links to Beacon B, which Blue holds and Red can attack next. B links to Beacon C, which is neutral and blocked. C links to the Blue Reactor.">
+        <div class="node core n-red"><div class="hex">▲</div>Reactor</div>
+        <div class="link red"></div>
+        <div class="node n-red"><div class="hex">A</div>Red ▲</div>
+        <div class="link red"></div>
+        <div class="node n-blue"><div class="hex">B</div>Blue ◆</div>
+        <div class="link dash"></div>
+        <div class="node n-gold"><div class="hex">C</div>Neutral</div>
+        <div class="link grey"></div>
+        <div class="node core n-blue"><div class="hex">◆</div>Reactor</div>
+      </div>
+      <div class="legend reveal">
+        <span><i style="background:var(--red);box-shadow:0 0 8px var(--red)"></i>Held link</span>
+        <span><i style="background:repeating-linear-gradient(90deg,var(--blue2) 0 6px,transparent 6px 10px)"></i>Next Beacon to capture</span>
+        <span><i style="background:repeating-linear-gradient(90deg,#666 0 6px,transparent 6px 10px)"></i>Blocked</span>
+        <span style="color:#8f959e">Example only. Real maps may branch.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODES -->
+  <section id="modes">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">Ways to play</span>
+        <h2>Planned game modes</h2>
+        <p>These modes are planned. Right now, driving, on-foot combat, Beacon capture and bots are working in testing.</p>
+      </div>
+      <div class="modes">
+        <div class="mode plate main reveal"><span class="when">Signature mode &middot; Planned</span><h3>Grid Conquest</h3><p>Capture Beacons linked in an Energy Grid. Link a path to the enemy base to trigger Overdrive and attack their Reactor.</p></div>
+        <div class="mode plate reveal"><span class="when">Planned</span><h3>Siege Assault</h3><p>Attackers complete missions while defenders try to stop them. Ideas include Dustline Drill (escort a slow drilling rig to a fortress wall), Bastion Breach and Orbital Relay.</p></div>
+        <div class="mode plate reveal"><span class="when">Planned</span><h3>Chaos Race</h3><p>Races over huge ramps and jumps, with shortcuts and wild crashes.</p></div>
+        <div class="mode plate reveal"><span class="when">Planned</span><h3>Arena Clash</h3><p>Pure combat with no objectives. Play as teams, or free-for-all where it's every player for themselves.</p></div>
+        <div class="mode plate reveal"><span class="when">Planned</span><h3>Vehicle Mayhem</h3><p>Battles and stunt driving, all about the vehicles.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="hazard" aria-hidden="true"></div>
+
+  <!-- PLAY YOUR WAY -->
+  <section class="fighters" id="comfort">
+    <div class="wrap split">
       <div class="reveal">
-        <span class="tag">Team Conquest</span>
-        <h2 style="font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:16px">Control the grid</h2>
-        <p style="color:var(--muted);font-size:1.1rem">Red versus Blue. Control pods sit across the map, linked by an energy grid. Take them in order, and you carve a path straight to the enemy's core.</p>
-        <ul class="list">
-          <li><b>Hold to capture.</b> Exit your vehicle and stay inside the pod's zone until it converts.</li>
-          <li><b>Sky-high beams.</b> Owned pods blaze red or blue, visible from anywhere on the map.</li>
-          <li><b>Linked nodes.</b> You can only attack a pod that connects to ground you already hold. <span class="proposed">Proposed</span></li>
-          <li><b>Overdrive.</b> Link a full chain to the enemy core and its defenses drop for a final assault. <span class="proposed">Proposed</span></li>
-        </ul>
+        <span class="tag">Play your way</span>
+        <h2 style="font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:16px">Built so more people can play</h2>
+        <div class="arsenal feats">
+          <div class="item plate"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/><circle cx="18" cy="16" r="3"/></svg></span><div><h3>Choose your effects</h3><p>Pick Standard, Reduced, or Clean, which shows no blood. Players are knocked down, not killed.</p></div></div>
+          <div class="item plate"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L9 5h2l5 15M6 14h8M17 9h4M19 7v4"/></svg></span><div><h3>Big, readable text</h3><p>Clear text that's easy to read on a phone.</p></div></div>
+          <div class="item plate"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5"/><circle cx="16" cy="11" r="1"/><circle cx="18" cy="14" r="1"/></svg></span><div><h3>Adjustable controls</h3><p>Set up the controls the way that's comfortable for you.</p></div></div>
+          <div class="item plate"><span class="ico" style="font-size:1.3rem;gap:2px;display:flex"><span class="tm red" aria-hidden="true">▲</span><span class="tm blue" aria-hidden="true">◆</span></span><div><h3>Colours and shapes</h3><p>Red is ▲ and Blue is ◆, so colour-blind players can tell the teams apart.</p></div></div>
+        </div>
       </div>
       <figure class="art reveal">
         <span class="concept">Concept art</span>
-        <img src="assets/energy-grid.webp" srcset="assets/energy-grid-800.webp 800w, assets/energy-grid.webp 1600w" sizes="(max-width: 860px) 100vw, 560px" alt="Concept art: Red and Blue fighters battle across an energy grid linking control nodes A, B and C, each with a colored beam" width="1600" height="937" loading="lazy">
-        <figcaption>The energy grid: owned connections, the next node you can capture, and blocked links.</figcaption>
+        <img src="assets/territory-warfare.webp" srcset="assets/territory-warfare-800.webp 800w, assets/territory-warfare.webp 1600w" sizes="(max-width: 860px) 100vw, 560px" alt="Concept art: fighters on foot clash around red, blue and gold Beacons" width="1600" height="800" loading="lazy">
+        <figcaption>On-foot fighting around the Beacons.</figcaption>
       </figure>
     </div>
+  </section>
 
-    <div class="chain plate reveal" role="img" aria-label="Example energy grid: Red Core links to node A, which Red owns. A links to node B, which Blue owns and Red can attack next. B links to node C, which is neutral and blocked. C links to the Blue Core.">
-      <div class="node core n-red"><div class="hex">CORE</div>Red</div>
-      <div class="link red"></div>
-      <div class="node n-red"><div class="hex">A</div>Red</div>
-      <div class="link red"></div>
-      <div class="node n-blue"><div class="hex">B</div>Blue</div>
-      <div class="link dash"></div>
-      <div class="node n-gold"><div class="hex">C</div>Neutral</div>
-      <div class="link grey"></div>
-      <div class="node core n-blue"><div class="hex">CORE</div>Blue</div>
-    </div>
-    <div class="legend reveal">
-      <span><i style="background:var(--red);box-shadow:0 0 8px var(--red)"></i>Owned connection</span>
-      <span><i style="background:repeating-linear-gradient(90deg,var(--blue2) 0 6px,transparent 6px 10px)"></i>Next capture target</span>
-      <span><i style="background:repeating-linear-gradient(90deg,#666 0 6px,transparent 6px 10px)"></i>Blocked</span>
-      <span style="color:#8f959e">Example layout only. Maps may branch.</span>
-    </div>
-
-    <div class="rules">
-      <div class="rule plate reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><h3>No instant steals</h3><p>Capturing takes real time in the zone. Touching it or driving past does nothing.</p></div>
-      <div class="rule plate reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M7 22h10M9 6l3-4 3 4"/></svg><h3>Beams don't lie</h3><p>Look up to read the battle. Beams also use emblems and shapes, not color alone.</p></div>
-      <div class="rule plate reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg><h3>Defend or lose it</h3><p>The fight happens around the pod while one team captures and the other tries to stop them.</p></div>
-      <div class="rule plate reveal"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><h3>Push the front</h3><p>Linked pods create moving battle lines instead of random chaos.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- MAPS -->
-<section id="maps">
-  <div class="wrap split rev">
-    <figure class="art reveal">
-      <span class="concept">Map concept</span>
-      <img src="assets/crater-junction.webp" srcset="assets/crater-junction-800.webp 800w, assets/crater-junction.webp 1339w" sizes="(max-width: 860px) 100vw, 600px" alt="Concept map of Crater Junction: Red base and node A on the left, a central crater with neutral node B, Blue base and node C on the right, with three lanes and pickups marked" width="1339" height="784" loading="lazy">
-      <figcaption>Crater Junction: an early layout idea, not a final map.</figcaption>
-    </figure>
-    <div class="reveal">
-      <span class="tag">Map concept</span>
-      <h2 style="font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:16px">Crater Junction</h2>
-      <p style="color:var(--muted);font-size:1.1rem">Two fortified bases. One neutral crater in the middle. Three ways to get there, and each one changes the fight.</p>
-      <ul class="list">
-        <li><b>Lane 1: The Main Boulevard.</b> The fast, direct vehicle route through the center.</li>
-        <li><b>Lane 2: The Outer Overpass.</b> A high ridge with a jump ramp, and a heavy weapon and shield pickup for those who dare.</li>
-        <li><b>Lane 3: The Low Gully.</b> An on-foot flanking route under the action.</li>
-      </ul>
-      <p style="color:#8f959e;font-size:0.95rem">More map ideas, including Industry Forge, are in early exploration.</p>
-    </div>
-  </div>
-</section>
-
-<div class="hazard" aria-hidden="true"></div>
-
-<!-- ARSENAL -->
-<section id="arsenal">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="tag">Arsenal &amp; stunts</span>
-      <h2>Gear up. Then go airborne.</h2>
-      <p>Weapons and supplies are scattered across every map. Walk over them to grab them. Where you place your fights depends on where the good stuff is.</p>
-    </div>
-    <div class="arsenal">
-      <div class="item plate reveal"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13l3-2h2v4h-2l-1 2H9l-2 6H4l1-6H3z"/></svg></span><div><h3>Combat weapons</h3><p>Primary fire plus a utility mode. Rarer, heavier weapons sit in riskier spots.</p></div></div>
-      <div class="item plate reveal"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></span><div><h3>Energy shields</h3><p>Some weapons carry a built-in shield. Limited power, recharge delay. No invincibility.</p></div></div>
-      <div class="item plate reveal"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="14" r="7"/><path d="M15 8l3-3M18 2v3h3"/></svg></span><div><h3>Throwables</h3><p>Fictional energy bombs, EMP-style blasts and smoke cover.</p></div></div>
-      <div class="item plate reveal"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M9 7V4h6v3M12 10v7M8.5 13.5h7"/></svg></span><div><h3>Health kits</h3><p>Patch yourself up on foot and get back in the fight.</p></div></div>
-      <div class="item plate reveal"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span><div><h3>Vehicle repair packs</h3><p>Keep your ride alive, separate from player healing.</p></div></div>
-      <div class="item plate reveal"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 7h-6zM12 9v8M7 22l5-5 5 5"/></svg></span><div><h3>Stunts <span class="proposed">Proposed</span></h3><p>Dodge-roll thrusters, jump jets, and high-speed ejections that land you fighting on foot.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- FIGHTERS -->
-<section class="fighters" id="fighters">
-  <div class="wrap split">
-    <div class="reveal">
-      <span class="tag">Fighters</span>
-      <h2 style="font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:16px">Nobody here is friendly</h2>
-      <p style="color:var(--muted);font-size:1.1rem">Pick an intimidating avatar and fight for either team. Your look is yours. Every fighter plays by the same rules.</p>
-      <div class="roster">
-        <div><b>Human Raiders</b><small>Battle-worn mercenaries</small></div>
-        <div><b>Alien Hunters</b><small>Unfamiliar and lethal</small></div>
-        <div><b>The Infected</b><small>Eerie undead combatants</small></div>
-        <div><b>Cyborg Enforcers</b><small>Part flesh, part machine</small></div>
+  <!-- CODE -->
+  <section class="code" id="code">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">The CAPTRAZE code</span>
+        <h2>Fight hard. Play fair.</h2>
       </div>
-      <p style="color:#8f959e;font-size:0.95rem">Avatar choice never changes speed, health, damage or capture time. Team color shows on armor accents and markers. Roster is a proposal; more families are being explored.</p>
+      <div class="code-grid">
+        <div class="law plate reveal"><span class="n">01</span><div><h3>Skill decides</h3><p>Every avatar plays the same. How you drive and fight is what counts.</p></div></div>
+        <div class="law plate reveal"><span class="n">02</span><div><h3>Stable before big</h3><p>A small, solid, fun game first. New modes only when they're ready.</p></div></div>
+      </div>
     </div>
-    <figure class="art reveal">
-      <span class="concept">Concept art</span>
-      <img src="assets/territory-warfare.webp" srcset="assets/territory-warfare-800.webp 800w, assets/territory-warfare.webp 1600w" sizes="(max-width: 860px) 100vw, 560px" alt="Concept art: raiders, aliens and infected fighters clash around red, blue and gold control pods" width="1600" height="800" loading="lazy">
-      <figcaption>Territory warfare: on-foot pod defense and combat.</figcaption>
-    </figure>
-  </div>
-</section>
+  </section>
 
-<!-- MODES -->
-<section id="modes">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="tag">Ways to play</span>
-      <h2>Pick your battle</h2>
+  <!-- ROADMAP -->
+  <section id="roadmap">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">Roadmap</span>
+        <h2>Where we are</h2>
+        <p>CAPTRAZE is in early testing. Driving, on-foot combat, Beacon capture and bots are working now. Other modes are planned, and features may change. There are no release dates.</p>
+      </div>
+      <div class="road reveal">
+        <div class="stage done"><div class="dot">✓</div><h3>Concept &amp; design</h3><p>Rules, maps and ideas on paper.</p></div>
+        <div class="stage done"><div class="dot">✓</div><h3>First prototype</h3><p>Driving, fighting and a Beacon.</p></div>
+        <div class="stage now"><div class="dot">2</div><span class="youare">We are here</span><h3>Early testing</h3><p>Beacon capture, racing, fighting and bots, offline.</p></div>
+        <div class="stage"><div class="dot">3</div><h3>More modes</h3><p>Planned modes, one at a time.</p></div>
+        <div class="stage"><div class="dot">4</div><h3>Possible launch</h3><p>Only when it's stable and fair.</p></div>
+      </div>
     </div>
-    <div class="modes">
-      <div class="mode plate main reveal"><span class="when">Main mode</span><h3>Team Conquest</h3><p>Red versus Blue. Capture and hold the pods, link the grid, take the win.</p></div>
-      <div class="mode plate reveal"><span class="when">Second mode</span><h3>Obstacle Racing</h3><p>Wild ramps, brutal jumps and hazards, all the way to the finish line.</p></div>
-      <div class="mode plate reveal"><span class="when">Planned</span><h3>Offline vs. Bots</h3><p>Fight computer-controlled opponents any time, even when few people are online.</p></div>
-      <div class="mode plate reveal"><span class="when">Long-term vision</span><h3>Community Map Hub</h3><p>Build maps on your phone or PC. Approved maps get shared with everyone.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- CODE -->
-<section class="code" id="code">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="tag">The CAPTRAZE code</span>
-      <h2>Fight hard. Play fair.</h2>
-    </div>
-    <div class="code-grid">
-      <div class="law plate reveal"><span class="n">01</span><div><h3>Zero pay-to-win</h3><p>Money never buys power. Any future purchases are cosmetic: skins, outfits, beam effects and supporter badges.</p></div></div>
-      <div class="law plate reveal"><span class="n">02</span><div><h3>Skill decides</h3><p>Every avatar plays the same. Stronger pickups are earned on the map, not in a store.</p></div></div>
-      <div class="law plate reveal"><span class="n">03</span><div><h3>Stable before big</h3><p>A small, solid, fun game first. Bigger matches and features only when they're ready.</p></div></div>
-      <div class="law plate reveal"><span class="n">04</span><div><h3>Built for adults</h3><p>An 18+ community, with community maps checked and approved before anyone plays them.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ROADMAP -->
-<section id="roadmap">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="tag">Roadmap</span>
-      <h2>Where we are</h2>
-      <p>CAPTRAZE is in the planning and design stage. Nothing is in development yet, and there are no release dates. Each stage has to prove itself before the next one starts.</p>
-    </div>
-    <div class="road reveal">
-      <div class="stage now"><div class="dot">0</div><span class="youare">We are here</span><h3>Concept &amp; design</h3><p>Rules, maps and ideas on paper.</p></div>
-      <div class="stage"><div class="dot">1</div><h3>Tiny prototype</h3><p>One arena, one vehicle, one pod.</p></div>
-      <div class="stage"><div class="dot">2</div><h3>Offline slice</h3><p>A few maps, racing and bots.</p></div>
-      <div class="stage"><div class="dot">3</div><h3>Multiplayer tests</h3><p>Small private online matches.</p></div>
-      <div class="stage"><div class="dot">4</div><h3>Possible launch</h3><p>Only when it's stable and fair.</p></div>
-      <div class="stage"><div class="dot">5</div><h3>Creator tools</h3><p>Map builders and the Map Hub.</p></div>
-    </div>
-  </div>
-</section>
+  </section>
 
 </main>
 
@@ -513,11 +473,11 @@
   <div class="wrap foot">
     <div>
       <div class="logo">CAPT<b>R</b>AZE</div>
-      <p>A future game concept from <a href="https://lippyroboticslabs.com/">Lippy Tech Labs</a>. CAPTRAZE is a working title. All artwork is concept art, not gameplay, and every feature shown is subject to change. Nothing on this site is a release commitment.</p>
+      <p>A game in development by <a href="https://lippyroboticslabs.com/">Lippy Tech Labs</a>. CAPTRAZE is in early testing. Artwork is concept art, not gameplay. Modes marked planned are not built yet, and features may change. Nothing on this site is a release commitment.</p>
       <p>Copyright © 2026 Patrick Evan Lippy. All rights reserved.</p>
     </div>
     <nav aria-label="Footer">
-      <a href="#game">The Game</a><a href="#conquest">Conquest</a><a href="#maps">Maps</a><a href="#arsenal">Arsenal</a><a href="#fighters">Fighters</a><a href="#roadmap">Roadmap</a>
+      <a href="#game">The Game</a><a href="#conquest">Grid Conquest</a><a href="#modes">Modes</a><a href="#comfort">Play Your Way</a><a href="#roadmap">Roadmap</a>
     </nav>
   </div>
 </footer>
