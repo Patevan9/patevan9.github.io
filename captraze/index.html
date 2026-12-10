@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en" class="gate-locked">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#08080a">
 <meta name="robots" content="noindex">
 <title>CAPTRAZE</title>
-<meta name="description" content="CAPTRAZE: Drive. Capture. Conquer. A fast arcade action game for Android in development by Lippy Tech Labs. Drive buggies, jump out to fight on foot, and capture Beacons. Red team versus Blue team. For adults 18+.">
+<meta name="description" content="CAPTRAZE: Drive. Capture. Conquer. A fast arcade action game for Android in development by Lippy Tech Labs. Drive buggies, jump out to fight on foot, and capture Beacons. Red team versus Blue team. Expected rating: Teen/Mature. Arcade blood can be switched off.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='32,2 60,18 60,46 32,62 4,46 4,18' fill='%23111' stroke='%23e3131b' stroke-width='4'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-weight='900' font-size='32' text-anchor='middle' fill='%23e3131b'%3ER%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,32 +49,6 @@
   .btn-steel { background: linear-gradient(180deg, #3a3f47, #23262c); color: #fff; }
 
   .concept { position: absolute; top: 12px; left: 12px; z-index: 2; font-family: 'Teko', sans-serif; font-weight: 600; letter-spacing: 0.14em; font-size: 1.05rem; text-transform: uppercase; background: rgba(0,0,0,0.78); color: var(--gold); border: 1px solid rgba(245,179,1,0.6); padding: 2px 10px 0; line-height: 1.4; }
-
-  /* ===================== AGE GATE ===================== */
-  .gate { position: fixed; inset: 0; z-index: 500; display: flex; align-items: center; justify-content: center; padding: 20px; overflow-y: auto;
-    background: radial-gradient(800px 500px at 50% 40%, rgba(227,19,27,0.25), transparent 70%), linear-gradient(rgba(5,5,7,0.86), rgba(5,5,7,0.95)), url('assets/territory-warfare-800.webp') center / cover; }
-  html:not(.gate-locked) .gate { display: none; }
-  html.gate-locked body > *:not(.gate):not(noscript) { visibility: hidden; }
-  html.gate-locked body { overflow: hidden; }
-  .gate-box { width: 100%; max-width: 520px; padding: 34px 30px 30px; text-align: center; margin: auto; }
-  .gate-box .logo { font-size: clamp(2.6rem, 11vw, 3.6rem); margin-bottom: 4px; }
-  .gate-box .motto { font-family: 'Teko', sans-serif; font-size: 1.5rem; letter-spacing: 0.2em; color: var(--muted); margin-bottom: 22px; }
-  .gate-badge { display: inline-block; font-family: 'Russo One', sans-serif; font-size: 2.2rem; color: #fff; background: var(--red); padding: 6px 16px 4px; margin-bottom: 16px; clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%); }
-  .gate-box h2 { font-size: 1.35rem; margin-bottom: 8px; }
-  .gate-box p { color: var(--muted); font-size: 1.02rem; margin-bottom: 20px; }
-  .dob { display: grid; grid-template-columns: 1.4fr 1fr 1.2fr; gap: 10px; margin-bottom: 18px; text-align: left; }
-  .dob label { display: block; font-family: 'Teko', sans-serif; font-size: 1.15rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--steel); margin-bottom: 2px; }
-  .dob select { width: 100%; min-height: 52px; padding: 0 12px; font: 600 1.05rem 'Barlow', sans-serif; color: #fff; background: #0c0d10; border: 1px solid #3a3f47; border-radius: 0; appearance: none; -webkit-appearance: none;
-    background-image: linear-gradient(45deg, transparent 50%, var(--red2) 50%), linear-gradient(-45deg, transparent 50%, var(--red2) 50%); background-position: calc(100% - 18px) 23px, calc(100% - 12px) 23px; background-size: 6px 6px; background-repeat: no-repeat; }
-  .dob select:focus { border-color: var(--red2); }
-  .gate .btn { width: 100%; }
-  .gate-msg { min-height: 1.6em; margin-top: 14px; font-weight: 600; }
-  .gate-msg.err { color: #ff8a8a; }
-  .gate-denied { display: none; }
-  .gate.denied .gate-form { display: none; }
-  .gate.denied .gate-denied { display: block; }
-  .gate-denied h2 { color: var(--red2); font-size: 1.8rem; margin-bottom: 10px; }
-  .gate-fine { font-size: 0.86rem !important; color: #8f959e !important; margin: 18px 0 0 !important; }
 
   /* ===================== HEADER ===================== */
   header { position: sticky; top: 0; z-index: 100; background: rgba(8,8,10,0.9); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
@@ -248,14 +222,12 @@
     .hex { width: 40px; height: 44px; font-size: 1.05rem; }
     .core .hex { width: 46px; height: 52px; font-size: 0.68rem; }
     .node { font-size: 0.92rem; }
-    .gate-box { padding: 28px 18px 24px; }
     .dob { grid-template-columns: 1fr 1fr; }
     .dob .m { grid-column: 1 / -1; }
     .motto-big { font-size: 1.65rem; letter-spacing: 0.07em; }
-    .gate-box .motto { font-size: 1.2rem; letter-spacing: 0.1em; }
-    .gate .btn { font-size: 1.25rem; padding: 0 16px; }
   }
   /* =================== OVERHAUL (Dec 2026) =================== */
+  .rating-note { display: inline-block; margin: 14px 0 22px; padding: 6px 12px; font-weight: 600; font-size: 1rem; color: #fff; background: rgba(0,0,0,0.6); border-left: 3px solid var(--gold); }
   .tm.red { color: var(--red2); } .tm.blue { color: var(--blue2); }
   .proposed.live { color: #3fe08a; border-color: rgba(63,224,138,0.5); }
   .feats { grid-template-columns: 1fr; margin-top: 8px; }
@@ -267,35 +239,6 @@
 </style>
 </head>
 <body>
-
-<!-- ===================== AGE GATE ===================== -->
-<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
-  <div class="gate-box plate">
-    <div class="logo">CAPT<b>R</b>AZE</div>
-    <div class="motto">DRIVE. CAPTURE. CONQUER.</div>
-    <div class="gate-badge" aria-hidden="true">18+</div>
-
-    <form class="gate-form" id="gate-form" novalidate>
-      <h2 id="gate-title">Adults only</h2>
-      <p>This site contains fictional combat and intense sci-fi imagery. Enter your date of birth to continue.</p>
-      <div class="dob">
-        <div class="m"><label for="dob-m">Month</label><select id="dob-m" required><option value="">Month</option></select></div>
-        <div><label for="dob-d">Day</label><select id="dob-d" required><option value="">Day</option></select></div>
-        <div><label for="dob-y">Year</label><select id="dob-y" required><option value="">Year</option></select></div>
-      </div>
-      <button class="btn btn-red" type="submit">Enter the arena</button>
-      <div class="gate-msg" id="gate-msg" role="alert" aria-live="assertive"></div>
-      <p class="gate-fine">Your date of birth is only checked on this device. It is never saved or sent anywhere.</p>
-    </form>
-
-    <div class="gate-denied" id="gate-denied" tabindex="-1">
-      <h2>Access denied</h2>
-      <p>You must be 18 or older to enter the CAPTRAZE website.</p>
-      <a class="btn btn-steel" href="https://lippyroboticslabs.com/">Go to Lippy Tech Labs</a>
-    </div>
-  </div>
-</div>
-<noscript><div style="position:fixed;inset:0;z-index:600;display:flex;align-items:center;justify-content:center;background:#08080a;color:#fff;padding:24px;text-align:center;font:18px Barlow,sans-serif">Please turn on JavaScript to confirm your age and enter the CAPTRAZE website.</div></noscript>
 
 <a class="skip" href="#main">Skip to content</a>
 
@@ -326,6 +269,7 @@
       <h1>Capt<b>r</b>aze</h1>
       <div class="motto-big" aria-label="Drive. Capture. Conquer."><span>Drive.</span> <span>Capture.</span> <span>Conquer.</span></div>
       <p class="lead">A fast arcade action game for Android. Drive buggies, jump out at any time to fight on foot, and battle Red team <span class="tm red" aria-label="triangle">▲</span> against Blue team <span class="tm blue" aria-label="diamond">◆</span>. Playable offline against bots.</p>
+      <p class="rating-note">Expected rating: Teen/Mature. Arcade blood can be switched off.</p>
       <div class="btns">
         <a class="btn btn-red" href="#modes">See the modes</a>
         <a class="btn btn-steel" href="#roadmap">Where we are</a>
@@ -443,7 +387,7 @@
         <span class="tag">Play your way</span>
         <h2 style="font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:16px">Built so more people can play</h2>
         <div class="arsenal feats">
-          <div class="item plate"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/><circle cx="18" cy="16" r="3"/></svg></span><div><h3>Choose your effects</h3><p>Pick Standard, Reduced, or Clean, which shows no blood. Players are knocked down, not killed.</p></div></div>
+          <div class="item plate"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/><circle cx="18" cy="16" r="3"/></svg></span><div><h3>Choose your effects</h3><p>Pick Standard, Reduced, or Clean, which shows no blood. You choose when you first start the game, and Clean is the default. Players are knocked down, not killed.</p></div></div>
           <div class="item plate"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L9 5h2l5 15M6 14h8M17 9h4M19 7v4"/></svg></span><div><h3>Big, readable text</h3><p>Clear text that's easy to read on a phone.</p></div></div>
           <div class="item plate"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5"/><circle cx="16" cy="11" r="1"/><circle cx="18" cy="14" r="1"/></svg></span><div><h3>Adjustable controls</h3><p>Set up the controls the way that's comfortable for you.</p></div></div>
           <div class="item plate"><span class="ico" style="font-size:1.3rem;gap:2px;display:flex"><span class="tm red" aria-hidden="true">▲</span><span class="tm blue" aria-hidden="true">◆</span></span><div><h3>Colours and shapes</h3><p>Red is ▲ and Blue is ◆, so colour-blind players can tell the teams apart.</p></div></div>
@@ -468,7 +412,7 @@
         <div class="law plate reveal"><span class="n">01</span><div><h3>Zero pay-to-win</h3><p>Money never buys power. Any future purchases are cosmetic: skins, outfits, beam effects and supporter badges.</p></div></div>
         <div class="law plate reveal"><span class="n">02</span><div><h3>Skill decides</h3><p>Every avatar plays the same. How you drive and fight is what counts.</p></div></div>
         <div class="law plate reveal"><span class="n">03</span><div><h3>Stable before big</h3><p>A small, solid, fun game first. New modes only when they're ready.</p></div></div>
-        <div class="law plate reveal"><span class="n">04</span><div><h3>Built for adults</h3><p>An 18+ community, with community maps checked and approved before anyone plays them.</p></div></div>
+        <div class="law plate reveal"><span class="n">04</span><div><h3>Clear about content</h3><p>Expected rating: Teen/Mature. Arcade blood can be switched off, and community maps will be checked and approved before anyone plays them.</p></div></div>
       </div>
     </div>
   </section>
@@ -509,49 +453,6 @@
 
 <script>
 (function () {
-  var root = document.documentElement;
-  var KEY = 'captraze_age_ok', DAYS = 30;
-  function store(fn) { try { return fn(window.localStorage); } catch (e) { return null; } }
-
-  // Already verified on this device recently?
-  var ok = store(function (s) { var t = +s.getItem(KEY); return t && (Date.now() - t) < DAYS * 864e5; });
-  if (ok) unlock(false);
-
-  // Fill date selects
-  var mSel = document.getElementById('dob-m'), dSel = document.getElementById('dob-d'), ySel = document.getElementById('dob-y');
-  ['January','February','March','April','May','June','July','August','September','October','November','December'].forEach(function (n, i) { mSel.add(new Option(n, i + 1)); });
-  for (var d = 1; d <= 31; d++) dSel.add(new Option(d, d));
-  var thisYear = new Date().getFullYear();
-  for (var y = thisYear; y >= thisYear - 110; y--) ySel.add(new Option(y, y));
-
-  var gate = document.getElementById('gate'), msg = document.getElementById('gate-msg');
-  if (!ok) setTimeout(function () { mSel.focus(); }, 50);
-
-  document.getElementById('gate-form').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var m = +mSel.value, d = +dSel.value, y = +ySel.value;
-    msg.className = 'gate-msg err';
-    if (!m || !d || !y) { msg.textContent = 'Please choose your month, day and year of birth.'; return; }
-    var dob = new Date(y, m - 1, d);
-    if (dob.getMonth() !== m - 1 || dob.getDate() !== d) { msg.textContent = 'That date does not exist. Please check the day.'; return; }
-    var now = new Date();
-    var age = now.getFullYear() - y - ((now.getMonth() < m - 1 || (now.getMonth() === m - 1 && now.getDate() < d)) ? 1 : 0);
-    if (dob > now) { msg.textContent = 'That date is in the future. Please check it.'; return; }
-    if (age >= 18) {
-      store(function (s) { s.setItem(KEY, String(Date.now())); });
-      unlock(true);
-    } else {
-      gate.classList.add('denied');
-      document.getElementById('gate-denied').focus();
-    }
-  });
-
-  function unlock(focusMain) {
-    root.classList.remove('gate-locked');
-    var g = document.getElementById('gate'); if (g) g.setAttribute('aria-hidden', 'true');
-    if (focusMain) { var h = document.querySelector('.hero h1'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } }
-  }
-
   // Menu
   var btn = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
   btn.addEventListener('click', function () {
