@@ -7,7 +7,9 @@
 <meta name="robots" content="noindex">
 <title>CAPTRAZE</title>
 <meta name="description" content="CAPTRAZE: Drive. Capture. Conquer. A fast arcade action game for Android in development by Lippy Tech Labs. Drive buggies, jump out to fight on foot, and capture Beacons. Red team versus Blue team. Expected rating: Teen/Mature. Arcade blood can be switched off.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='32,2 60,18 60,46 32,62 4,46 4,18' fill='%23111' stroke='%23e3131b' stroke-width='4'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-weight='900' font-size='32' text-anchor='middle' fill='%23e3131b'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Teko:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -238,6 +240,15 @@
   @media (max-width: 860px) { .modes { grid-template-columns: repeat(2, 1fr); } .road { grid-template-columns: repeat(3, 1fr); } }
   @media (max-width: 380px) { .chain { padding: 14px 4px; gap: 1px; } .chain .link { min-width: 3px !important; } .chain .hex { width: 34px; height: 38px; font-size: 0.9rem; } .chain .node { font-size: 0.72rem !important; } }
   @media (max-width: 600px) { .chain .node { font-size: 0.8rem; letter-spacing: 0.02em; gap: 6px; } .chain .link { min-width: 6px; } .modes { grid-template-columns: 1fr; } .road { grid-template-columns: 1fr 1fr; } }
+  /* =================== KEY ART HERO (Dec 2026) =================== */
+  .hero { min-height: 0 !important; display: block; padding: 34px 0 64px !important; background: radial-gradient(700px 320px at 15% 20%, rgba(31,139,255,0.16), transparent 70%), radial-gradient(700px 320px at 85% 20%, rgba(227,19,27,0.16), transparent 70%); }
+  .hero::before, .hero::after { display: none; }
+  .hero .wrap::before { display: none !important; }
+  .key-art { position: relative; margin: 0 0 26px; border: 1px solid #2a2e35; overflow: hidden; clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px); box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+  .key-art img { display: block; width: 100%; height: auto; }
+  .key-art .concept { top: 10px; left: auto; right: 10px; font-size: 0.85rem; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  @media (max-width: 600px) { .hero { padding: 18px 0 48px !important; } .key-art { margin-bottom: 20px; } }
 </style>
 </head>
 <body>
@@ -263,13 +274,13 @@
 
   <!-- HERO -->
   <section class="hero" id="top">
-    <div class="hero-bg" role="img" aria-label="Concept art: armored buggies race and fire across a battlefield toward glowing Beacons"></div>
-    <div class="beams" aria-hidden="true"><div class="beam r"></div><div class="beam g"></div><div class="beam b"></div></div>
-    <span class="concept">Concept art</span>
     <div class="wrap">
+      <figure class="key-art">
+        <img src="assets/key-art.webp" alt="CAPTRAZE key art: the CAPTRAZE logo with the motto Drive. Capture. Conquer., above a blue buggy and a red buggy racing toward a glowing Beacon while two soldiers fight on foot" width="1024" height="500" fetchpriority="high">
+        <span class="concept">Concept art</span>
+      </figure>
       <div class="status">In development &middot; Early testing</div>
-      <h1>Capt<b>r</b>aze</h1>
-      <div class="motto-big" aria-label="Drive. Capture. Conquer."><span>Drive.</span> <span>Capture.</span> <span>Conquer.</span></div>
+      <h1 class="sr-only">CAPTRAZE: Drive. Capture. Conquer.</h1>
       <p class="lead">A fast arcade action game for Android. Drive buggies, jump out at any time to fight on foot, and battle Red team <span class="tm red" aria-label="triangle">▲</span> against Blue team <span class="tm blue" aria-label="diamond">◆</span>. Playable offline against bots.</p>
       <p class="rating-note">Expected rating: Teen/Mature. Arcade blood can be switched off.</p>
       <div class="btns">

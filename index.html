@@ -455,13 +455,13 @@
   .cap-go { display: inline-flex; align-items: center; gap: 10px; min-height: 50px; padding: 0 24px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 1.2rem; letter-spacing: 0.1em; text-transform: uppercase; color: #fff;
     background: linear-gradient(180deg, #ff3b3b, #e3131b 60%, #a80d13); clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); }
   .cap-go svg { width: 18px; height: 18px; }
-  .cap-art { position: relative; min-height: 300px; background: url('captraze/assets/vehicle-combat.webp') 42% 100% / auto 162% no-repeat; }
-  .cap-art::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #15171b 0%, rgba(21,23,27,0.2) 40%, transparent 70%); }
+  .cap-art { position: relative; min-height: 300px; background: #0b0c10 url('captraze/assets/key-art.webp') center / contain no-repeat; }
+  .cap-art::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #15171b 0%, transparent 14%); }
   .cap-art span { position: absolute; right: 12px; bottom: 12px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.8rem; background: rgba(0,0,0,0.75); color: #f5b301; border: 1px solid rgba(245,179,1,0.5); padding: 2px 8px; }
   @media (max-width: 860px) {
     .cap-card { grid-template-columns: 1fr; }
-    .cap-art { order: -1; min-height: 200px; background-image: url('captraze/assets/vehicle-combat-800.webp'); background-size: 190% auto; background-position: 70% 80%; }
-    .cap-art::before { background: linear-gradient(0deg, #1c1f24 0%, transparent 55%); }
+    .cap-art { order: -1; min-height: 200px; min-height: 0; aspect-ratio: 1024 / 500; background-size: cover; background-position: center; }
+    .cap-art::before { display: none; }
     .cap-body { padding: 30px 22px; }
     .cap { padding: 64px 0; }
   }
@@ -699,7 +699,7 @@
         <a class="w-rp" href="#recipearl"><span class="w-ico"><img src="recipearl/recipearl-icon.webp" alt="" width="36" height="36"></span>Recipearl</a>
         <a class="w-tol" href="#tolliver"><span class="w-ico" style="background:#0d1a2b"><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><circle cx="12" cy="18" r="5" fill="#2a74d6"/><circle cx="12" cy="18" r="2.2" fill="#06101d"/><circle cx="24" cy="18" r="5" fill="#2a74d6"/><circle cx="24" cy="18" r="2.2" fill="#06101d"/></svg></span>Tolliver</a>
         <a class="w-ai" href="#tolliver-ai"><span class="w-ico" style="background:#16112c"><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><g stroke="#8f7bff" stroke-width="1.4"><path d="M10 12l8 6 8-7M18 18l-6 8M18 18l7 7"/></g><g fill="#5ef2e0"><circle cx="10" cy="12" r="2.4"/><circle cx="26" cy="11" r="2.4"/><circle cx="18" cy="18" r="3"/><circle cx="12" cy="26" r="2.4"/><circle cx="25" cy="25" r="2.4"/></g></svg></span>Tolliver AI</a>
-        <a class="w-cap" href="#captraze"><span class="w-ico" style="background:#16080a"><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><polygon points="18,6 28,12 28,24 18,30 8,24 8,12" fill="none" stroke="#e3131b" stroke-width="2"/><text x="18" y="23" text-anchor="middle" font-family="Arial Black,Arial" font-weight="900" font-size="12" fill="#e3131b">R</text></svg></span>CAPTRAZE</a>
+        <a class="w-cap" href="#captraze"><span class="w-ico" style="background:#16080a"><img src="captraze/assets/icon-96.png" width="36" height="36" alt=""></span>CAPTRAZE</a>
       </nav>
     </div>
 
@@ -959,7 +959,7 @@
         <div class="cap-badges"><span>Early testing</span><span>Expected rating: Teen/Mature</span></div>
         <span class="cap-go">Enter the CAPTRAZE site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
       </div>
-      <div class="cap-art" role="img" aria-label="Concept art: armored buggies racing across a battlefield"><span>Concept art</span></div>
+      <div class="cap-art" role="img" aria-label="CAPTRAZE key art: the CAPTRAZE logo above a blue buggy and a red buggy racing toward a glowing Beacon"><span>Concept art</span></div>
     </a>
   </div>
 </section>
@@ -1071,7 +1071,7 @@
           <li><a href="glucose-privacy.html"><span class="ico"><img src="assets/glucose/glucose-icon.webp" alt="" width="38" height="38"></span><span><b>ClearBG Watch</b><small>Privacy policy</small></span></a></li>
           <li><a href="/lippyrobotics.github.io/"><span class="ico"><img src="assets/tolliver-icon.png" alt="" width="38" height="38"></span><span><b>Tolliver</b><small>AI companion website</small></span></a></li>
           <li><a href="recipearl/"><span class="ico"><img src="recipearl/recipearl-icon.webp" alt="" width="38" height="38"></span><span><b>Recipearl</b><small>Recipe app website</small></span></a></li>
-          <li><a href="https://lippyroboticslabs.com/captraze/"><span class="ico" style="background:#16080a;color:#e3131b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><polygon points="12,3 20,7.5 20,16.5 12,21 4,16.5 4,7.5"/><path d="M9.5 16V8h3a2.2 2.2 0 010 4.4h-3M12.5 12.4L15 16"/></svg></span><span><b>CAPTRAZE</b><small>Game in development</small></span></a></li>
+          <li><a href="https://lippyroboticslabs.com/captraze/"><span class="ico" style="background:#16080a;color:#e3131b"><img src="captraze/assets/icon-96.png" width="38" height="38" alt=""></span><span><b>CAPTRAZE</b><small>Game in development</small></span></a></li>
         </ul>
       </div>
 
