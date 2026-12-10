@@ -83,7 +83,7 @@
   .btns { display: flex; flex-wrap: wrap; gap: 14px; }
 
   section { padding: 100px 0; position: relative; }
-  section[id] { scroll-margin-top: 70px; }
+  section[id] { scroll-margin-top: 84px; }
   .sec-head { max-width: 760px; margin-bottom: 44px; }
   .sec-head h2 { font-size: clamp(2.2rem, 5vw, 3.6rem); margin-bottom: 14px; }
   .sec-head p { color: var(--muted); font-size: 1.12rem; }
@@ -216,6 +216,8 @@
     section { padding: 64px 0; }
     .hero { padding: 90px 0 50px; min-height: 88vh; }
     .hero-bg { background-position: 22% bottom; transform: scale(1.35); }
+    .hero .wrap { position: relative; }
+    .hero .wrap::before { content: ""; position: absolute; inset: -48px -20px -24px; z-index: -1; pointer-events: none; background: radial-gradient(ellipse 90% 70% at 40% 50%, rgba(8,8,10,0.78) 0%, rgba(8,8,10,0.5) 55%, rgba(8,8,10,0) 85%); }
     .rules, .modes, .arsenal, .roster { grid-template-columns: 1fr; }
     .road { grid-template-columns: 1fr 1fr; }
     .chain { padding: 18px 8px; gap: 2px; }
