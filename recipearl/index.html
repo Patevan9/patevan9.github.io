@@ -65,6 +65,9 @@
   .btn-red:hover { background: var(--red-d); }
   .btn-line { border-color: var(--line); color: var(--text); background: var(--card); }
   .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .play-badge { display: inline-block; border-radius: 12px; margin-bottom: 22px; transition: transform .2s ease; }
+  .play-badge:hover { transform: translateY(-2px); }
+  .play-badge img { height: 64px; width: auto; display: block; }
   .status { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--green); color: var(--green); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 22px; }
 
   .hero { padding: 64px 0 80px; background: radial-gradient(circle at 80% 30%, color-mix(in srgb, var(--wood) 22%, transparent), transparent 55%), var(--bg); }
@@ -139,7 +142,8 @@
       <h1>Your recipes.<br>Your kitchen.<br><span class="way">Your way.</span></h1>
       <p class="tagline">All your favorite recipes, safe and together.</p>
       <p class="body">Save recipes from your favorite websites, keep family favorites, and cook from a clear, easy-to-read page. Recipearl keeps your collection on your phone, with no account and no ads.</p>
-      <span class="status">Coming soon to Google Play</span>
+      <span class="status">Now on Google Play</span>
+      <div><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.lippyrobotics.recipearl"><img src="/recipearl/google-play-badge.png" alt="Get it on Google Play" width="481" height="180"></a></div>
       <div class="btns">
         <a class="btn btn-red" href="#features">See what it does</a>
         <a class="btn btn-line" href="/recipearl/privacy.html">Privacy policy</a>
@@ -224,6 +228,7 @@
         <a href="/recipearl/privacy.html">Privacy policy</a>
         <a href="/recipearl/terms.html">Terms of service</a>
         <a href="/recipearl/support.html">Support</a>
+        <a href="https://play.google.com/store/apps/details?id=com.lippyrobotics.recipearl">Get it on Google Play</a>
         <a href="mailto:lippytechlabs@gmail.com?subject=Recipearl">lippytechlabs@gmail.com</a>
       </nav>
     </div>
