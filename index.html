@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#120f0d">
-<title>Lippy Robotics Labs</title>
+<title>Lippy Tech Labs</title>
 <meta name="description" content="Big ideas. Small screens. Real enjoyment. Games, local AI companions and creative tools built with curiosity, care and respect for the people who use them.">
 <link rel="canonical" href="https://lippyroboticslabs.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lippyroboticslabs.com/">
-<meta property="og:site_name" content="Lippy Robotics Labs">
-<meta property="og:title" content="Lippy Robotics Labs — Big ideas. Small screens. Real enjoyment.">
+<meta property="og:site_name" content="Lippy Tech Labs">
+<meta property="og:title" content="Lippy Tech Labs — Big ideas. Small screens. Real enjoyment.">
 <meta property="og:description" content="Games, local AI companions and creative tools built with curiosity, care and respect for the people who use them.">
 <meta property="og:image" content="https://lippyroboticslabs.com/assets/labs-logo.png">
 <meta property="og:image:width" content="480">
 <meta property="og:image:height" content="480">
-<meta property="og:image:alt" content="Lippy Robotics Labs logo">
+<meta property="og:image:alt" content="Lippy Tech Labs logo">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://lippyroboticslabs.com/assets/labs-logo.png">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -25,12 +25,22 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Lippy Robotics Labs",
+  "name": "Lippy Tech Labs",
+  "alternateName": "Lippy Robotics Labs",
   "url": "https://lippyroboticslabs.com/",
   "founder": { "@type": "Person", "name": "Patrick Evan Lippy" },
-  "email": "lippyroboticslabs@gmail.com",
+  "email": "lippytechlabs@gmail.com",
   "logo": "https://lippyroboticslabs.com/assets/labs-logo.png",
   "sameAs": ["https://www.facebook.com/share/1H5ZSYpzSP/", "https://www.facebook.com/share/1YT5caAhK8/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Lippy Tech Labs",
+  "alternateName": ["Lippy Robotics Labs", "lippyroboticslabs.com"],
+  "url": "https://lippyroboticslabs.com/"
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -442,17 +452,16 @@
   .cap-body p { color: #b9bec6; font-size: 1.05rem; margin-bottom: 20px; max-width: 46ch; }
   .cap-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
   .cap-badges span { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.9rem; padding: 4px 10px; border: 1px solid #3a3f47; color: #f2f2f2; }
-  .cap-badges .adult { background: #e3131b; border-color: #e3131b; }
   .cap-go { display: inline-flex; align-items: center; gap: 10px; min-height: 50px; padding: 0 24px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 1.2rem; letter-spacing: 0.1em; text-transform: uppercase; color: #fff;
     background: linear-gradient(180deg, #ff3b3b, #e3131b 60%, #a80d13); clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); }
   .cap-go svg { width: 18px; height: 18px; }
-  .cap-art { position: relative; min-height: 300px; background: url('captraze/assets/vehicle-combat.webp') 42% 100% / auto 162% no-repeat; }
-  .cap-art::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #15171b 0%, rgba(21,23,27,0.2) 40%, transparent 70%); }
+  .cap-art { position: relative; min-height: 300px; background: #0b0c10 url('captraze/assets/key-art.webp') center / contain no-repeat; }
+  .cap-art::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #15171b 0%, transparent 14%); }
   .cap-art span { position: absolute; right: 12px; bottom: 12px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.8rem; background: rgba(0,0,0,0.75); color: #f5b301; border: 1px solid rgba(245,179,1,0.5); padding: 2px 8px; }
   @media (max-width: 860px) {
     .cap-card { grid-template-columns: 1fr; }
-    .cap-art { order: -1; min-height: 200px; background-image: url('captraze/assets/vehicle-combat-800.webp'); background-size: 190% auto; background-position: 70% 80%; }
-    .cap-art::before { background: linear-gradient(0deg, #1c1f24 0%, transparent 55%); }
+    .cap-art { order: -1; min-height: 200px; min-height: 0; aspect-ratio: 1024 / 500; background-size: cover; background-position: center; }
+    .cap-art::before { display: none; }
     .cap-body { padding: 30px 22px; }
     .cap { padding: 64px 0; }
   }
@@ -646,9 +655,9 @@
 
 <header>
   <nav class="wrap nav" aria-label="Main">
-    <a class="brand" href="#top" aria-label="Lippy Robotics Labs, back to top">
+    <a class="brand" href="#top" aria-label="Lippy Tech Labs, back to top">
       <img src="assets/labs-logo.png" alt="" width="44" height="44">
-      <span>Lippy <b>Robotics</b> Labs</span>
+      <span>Lippy <b>Tech</b> Labs</span>
     </a>
     <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu">☰</button>
     <ul id="menu">
@@ -676,7 +685,7 @@
 
   <div class="wrap hero-grid">
     <div>
-      <span class="kicker reveal">Lippy Robotics Labs</span>
+      <span class="kicker reveal">Lippy Tech Labs</span>
       <h1 class="reveal d1"><span>Big ideas.</span><span>Small screens.</span><span class="glow">Real enjoyment.</span></h1>
       <p class="lead reveal d2">Games, local AI companions and creative tools, built with curiosity, care and respect for the people who use them.</p>
       <div class="btns reveal d3">
@@ -690,12 +699,12 @@
         <a class="w-rp" href="#recipearl"><span class="w-ico"><img src="recipearl/recipearl-icon.webp" alt="" width="36" height="36"></span>Recipearl</a>
         <a class="w-tol" href="#tolliver"><span class="w-ico" style="background:#0d1a2b"><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><circle cx="12" cy="18" r="5" fill="#2a74d6"/><circle cx="12" cy="18" r="2.2" fill="#06101d"/><circle cx="24" cy="18" r="5" fill="#2a74d6"/><circle cx="24" cy="18" r="2.2" fill="#06101d"/></svg></span>Tolliver</a>
         <a class="w-ai" href="#tolliver-ai"><span class="w-ico" style="background:#16112c"><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><g stroke="#8f7bff" stroke-width="1.4"><path d="M10 12l8 6 8-7M18 18l-6 8M18 18l7 7"/></g><g fill="#5ef2e0"><circle cx="10" cy="12" r="2.4"/><circle cx="26" cy="11" r="2.4"/><circle cx="18" cy="18" r="3"/><circle cx="12" cy="26" r="2.4"/><circle cx="25" cy="25" r="2.4"/></g></svg></span>Tolliver AI</a>
-        <a class="w-cap" href="#captraze"><span class="w-ico" style="background:#16080a"><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><polygon points="18,6 28,12 28,24 18,30 8,24 8,12" fill="none" stroke="#e3131b" stroke-width="2"/><text x="18" y="23" text-anchor="middle" font-family="Arial Black,Arial" font-weight="900" font-size="12" fill="#e3131b">R</text></svg></span>CAPTRAZE</a>
+        <a class="w-cap" href="#captraze"><span class="w-ico" style="background:#16080a"><img src="captraze/assets/icon-96.png" width="36" height="36" alt=""></span>CAPTRAZE</a>
       </nav>
     </div>
 
     <div class="hero-logo-wrap reveal d1">
-      <img class="hero-logo" src="assets/labs-logo.png" alt="Lippy Robotics Labs logo: a brushed-steel gear with the words Lippy Robotics Labs in orange and silver" width="420" height="420">
+      <img class="hero-logo" src="assets/labs-logo.png" alt="Lippy Tech Labs logo: a brushed-steel gear with the words Lippy Tech Labs in orange and silver" width="420" height="420">
     </div>
   </div>
 </section>
@@ -788,7 +797,7 @@
 
       <div class="gg-note priv reveal d3">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>
-        <span><b>Private by design.</b> Your login stays on your watch, and your password or token is encrypted. No ads. No tracking. Lippy Robotics Labs never receives your readings or your login. The full privacy policy is also inside the app, under Settings, then About &amp; Privacy.</span>
+        <span><b>Private by design.</b> Your login stays on your watch, and your password or token is encrypted. No ads. No tracking. Lippy Tech Labs never receives your readings or your login. The full privacy policy is also inside the app, under Settings, then About &amp; Privacy.</span>
       </div>
       <div class="gg-note med reveal d3">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17.5v.01"/></svg>
@@ -827,7 +836,10 @@
       <span class="kicker reveal">Android recipe app</span>
       <h2 id="rp-title" class="reveal d1">Recipearl</h2>
       <p class="rp-tagline reveal d1">All your favorite recipes, safe and together.</p>
-      <span class="status reveal d1">Coming soon to Google Play</span>
+      <span class="status reveal d1">Now on Google Play</span>
+      <div class="btns reveal d1" style="margin-bottom:22px">
+        <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.lippyrobotics.recipearl"><img src="recipearl/google-play-badge-white.png" alt="Get Recipearl on Google Play" width="732" height="240"></a>
+      </div>
       <p class="rp-body reveal d2">Save recipes from your favorite websites, keep family favorites, and cook from a clear, easy-to-read page. Your collection stays on your phone, with no account and no ads.</p>
       <ul class="rp-feats reveal d2">
         <li><b>Save from websites</b>Share a recipe link, and Recipearl fills in the details.</li>
@@ -901,7 +913,10 @@
       </ul>
       <div class="t-price reveal d3">Planned price: <b>$9.99, one-time purchase</b>. Not on sale yet.</div>
       <div class="btns reveal d3">
-        <a class="btn btn-blue" href="https://www.facebook.com/share/1YT5caAhK8/">Follow Tolliver on Facebook
+        <a class="btn btn-blue" href="/lippyrobotics.github.io/">Visit the Tolliver website
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+        </a>
+        <a class="btn btn-dim" href="https://www.facebook.com/share/1YT5caAhK8/">Follow Tolliver on Facebook
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
         </a>
       </div>
@@ -940,14 +955,14 @@
   <div class="wrap">
     <a class="cap-card reveal" href="https://lippyroboticslabs.com/captraze/">
       <div class="cap-body">
-        <span class="cap-kicker">Future game concept</span>
+        <span class="cap-kicker">Game in development</span>
         <h2 class="cap-logo" id="cap-title">Capt<b>r</b>aze</h2>
         <div class="cap-motto"><span>Drive.</span> <span>Capture.</span> <span>Conquer.</span></div>
-        <p>A future multiplayer vehicle-combat and territory-control game for mobile. Red versus Blue: drive in hard, jump out and hold the pod.</p>
-        <div class="cap-badges"><span>In planning &amp; design</span><span class="adult">18+ website</span></div>
+        <p>A fast arcade action game for Android. Drive buggies, jump out at any time to fight on foot, and capture Beacons. Red team ▲ against Blue team ◆, playable offline against bots.</p>
+        <div class="cap-badges"><span>Early testing</span><span>Expected rating: Teen/Mature</span></div>
         <span class="cap-go">Enter the CAPTRAZE site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
       </div>
-      <div class="cap-art" role="img" aria-label="Concept art: armored combat vehicles racing across a battlefield"><span>Concept art</span></div>
+      <div class="cap-art" role="img" aria-label="CAPTRAZE key art: the CAPTRAZE logo above a blue buggy and a red buggy racing toward a glowing Beacon"><span>Concept art</span></div>
     </a>
   </div>
 </section>
@@ -1028,14 +1043,14 @@
         <div class="ch-label">Why I build</div>
         <div class="ch-text">
           <p>I build these things because I love technology. Because I still want to contribute something meaningful. And because I hope that, one day, what I make here can help support my family.</p>
-          <p>That's what Lippy Robotics Labs is.</p>
+          <p>That's what Lippy Tech Labs is.</p>
         </div>
       </div>
     </div>
 
     <div class="signature reveal">
       <img src="assets/labs-logo.png" alt="" width="72" height="72">
-      <div>Patrick Evan Lippy<small>Founder, Lippy Robotics Labs</small></div>
+      <div>Patrick Evan Lippy<small>Founder, Lippy Tech Labs</small></div>
     </div>
   </div>
 </section>
@@ -1057,8 +1072,10 @@
           <li><a href="https://lippyroboticslabs.com/rollabop-website/"><span class="ico"><img src="assets/rollabop/galaxy-ball.webp" alt="" width="38" height="38"></span><span><b>Rollabop</b><small>Game website</small></span></a></li>
           <li><a href="https://play.google.com/store/apps/details?id=com.lippyrobotics.rollabop"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 001.5.86l14-8.5a1 1 0 000-1.72l-14-8.5A1 1 0 005 3.5z"/></svg></span><span><b>Get Rollabop</b><small>On Google Play</small></span></a></li>
           <li><a href="glucose-privacy.html"><span class="ico"><img src="assets/glucose/glucose-icon.webp" alt="" width="38" height="38"></span><span><b>ClearBG Watch</b><small>Privacy policy</small></span></a></li>
+          <li><a href="/lippyrobotics.github.io/"><span class="ico"><img src="assets/tolliver-icon.png" alt="" width="38" height="38"></span><span><b>Tolliver</b><small>AI companion website</small></span></a></li>
           <li><a href="recipearl/"><span class="ico"><img src="recipearl/recipearl-icon.webp" alt="" width="38" height="38"></span><span><b>Recipearl</b><small>Recipe app website</small></span></a></li>
-          <li><a href="https://lippyroboticslabs.com/captraze/"><span class="ico" style="background:#16080a;color:#e3131b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><polygon points="12,3 20,7.5 20,16.5 12,21 4,16.5 4,7.5"/><path d="M9.5 16V8h3a2.2 2.2 0 010 4.4h-3M12.5 12.4L15 16"/></svg></span><span><b>CAPTRAZE</b><small>Concept site · 18+</small></span></a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.lippyrobotics.recipearl"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 001.5.86l14-8.5a1 1 0 000-1.72l-14-8.5A1 1 0 005 3.5z"/></svg></span><span><b>Get Recipearl</b><small>On Google Play</small></span></a></li>
+          <li><a href="https://lippyroboticslabs.com/captraze/"><span class="ico" style="background:#16080a;color:#e3131b"><img src="captraze/assets/icon-96.png" width="38" height="38" alt=""></span><span><b>CAPTRAZE</b><small>Game in development</small></span></a></li>
         </ul>
       </div>
 
@@ -1068,7 +1085,7 @@
         <ul class="c-links">
           <li><a href="https://www.facebook.com/share/1H5ZSYpzSP/"><span class="ico"><img src="assets/rollabop/galaxy-ball.webp" alt="" width="38" height="38"></span><span><b>Rollabop on Facebook</b><small>News and updates</small></span></a></li>
           <li><a href="https://www.facebook.com/share/1YT5caAhK8/"><span class="ico"><img src="assets/tolliver-icon.png" alt="" width="38" height="38"></span><span><b>Tolliver on Facebook</b><small>Follow its development</small></span></a></li>
-          <li><a href="mailto:lippyroboticslabs@gmail.com"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><b>Email</b><small>lippyroboticslabs@gmail.com</small></span></a></li>
+          <li><a href="mailto:lippytechlabs@gmail.com"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><b>Email</b><small>lippytechlabs@gmail.com</small></span></a></li>
         </ul>
       </div>
     </div>
@@ -1080,7 +1097,7 @@
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a class="brand" href="#top"><img src="assets/labs-logo.png" alt="" width="44" height="44"><span>Lippy <b>Robotics</b> Labs</span></a>
+      <a class="brand" href="#top"><img src="assets/labs-logo.png" alt="" width="44" height="44"><span>Lippy <b>Tech</b> Labs</span></a>
       <nav aria-label="Footer">
         <a href="#rollabop">Rollabop</a>
         <a href="#clearbg">ClearBG Watch</a>
