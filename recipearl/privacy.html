@@ -51,7 +51,7 @@
 <header>
   <p class="brand">Lippy Tech Labs</p>
   <h1>Recipearl Privacy Policy</h1>
-  <p class="updated">Last updated: December 7, 2026</p>
+  <p class="updated">Last updated: December 15, 2026</p>
 </header>
 
 <p>This Privacy Policy explains how the <strong>Recipearl</strong> recipe app for Android ("the app") handles your information. The app is made by Patrick Evan Lippy, Lippy Tech Labs ("we", "us").</p>
@@ -60,9 +60,10 @@
   <h2 id="short">The short version</h2>
   <ul>
     <li><strong>Lippy Tech Labs has no servers and does not receive your recipes.</strong> Recipearl does not automatically collect personal information for Lippy Tech Labs. If you contact us for support, we receive only what you choose to send, such as your email address and message. There are no user accounts and no ads.</li>
-    <li>Your recipes, photos, notes and shopping list are stored <strong>on your phone</strong>, in the app's private storage. They leave it when you choose to back up, print or share, and some phones can copy app data to a new phone during setup (see <a href="#files">Backups</a>).</li>
+    <li>Your recipes, photos, notes, ratings, collections, meal plans and shopping list are stored <strong>on your phone</strong>, in the app's private storage. They leave it when you choose to back up, print or share, and some phones can copy app data to a new phone during setup (see <a href="#files">Backups</a>).</li>
     <li>The app uses the internet to read recipe websites you choose and to check purchases with Google Play. Google's ML Kit photo text reader sends Google some diagnostic information, and Google's Play Billing component may also send Google technical information (see <a href="#photo">Read from Photo</a> and <a href="#third-parties">Third parties</a>). Recipearl does not upload your recipes.</li>
     <li>Backups are saved only where <strong>you</strong> choose.</li>
+    <li><strong>Premium is bought through Google Play.</strong> Google handles the payment. Recipearl does not receive your payment card details.</li>
   </ul>
 </section>
 
@@ -75,10 +76,11 @@
     <tr><td data-label="Information">Your recipes: title, ingredients, steps, category, notes and servings</td><td data-label="Why the app needs it">To keep your recipe collection</td><td data-label="Where it is sent">Not sent</td></tr>
     <tr><td data-label="Information">The web address a recipe came from</td><td data-label="Why the app needs it">To show where it came from and to spot duplicates</td><td data-label="Where it is sent">Not sent</td></tr>
     <tr><td data-label="Information">Recipe photos</td><td data-label="Why the app needs it">To show a photo with the recipe</td><td data-label="Where it is sent">Not sent</td></tr>
+    <tr><td data-label="Information">Your recipe ratings, Personal Collections and meal plans</td><td data-label="Why the app needs it">To organize your recipes and plan your meals</td><td data-label="Where it is sent">Not sent</td></tr>
     <tr><td data-label="Information">Your shopping list</td><td data-label="Why the app needs it">To keep your list</td><td data-label="Where it is sent">Not sent</td></tr>
     <tr><td data-label="Information">Your settings (light/dark, keep screen on while cooking)</td><td data-label="Why the app needs it">To remember your choices</td><td data-label="Where it is sent">Not sent</td></tr>
-    <tr><td data-label="Information">Confirmed Google Play purchases: product name, purchase time, whether it was acknowledged, when it was last checked, and a scrambled fingerprint of the purchase code (not the code itself)</td><td data-label="Why the app needs it">To show your membership</td><td data-label="Where it is sent">Not sent. Kept in a private app setting, not in backups; Google Play restores it after reinstalling.</td></tr>
-    <tr><td data-label="Information">Recently Deleted recipes and the previous version of an edited recipe</td><td data-label="Why the app needs it">So you can restore a deleted recipe or undo your last edit</td><td data-label="Where it is sent">Not sent</td></tr>
+    <tr><td data-label="Information">Confirmed Google Play purchases: product name, purchase time, whether it was acknowledged, when it was last checked, and a scrambled fingerprint of the purchase code (not the code itself)</td><td data-label="Why the app needs it">To show your membership (Free or Premium)</td><td data-label="Where it is sent">Not sent. Kept in a private app setting, not in backups; Google Play restores it after reinstalling.</td></tr>
+    <tr><td data-label="Information">Recipes in Deleted Recipes, and the previous version of an edited recipe</td><td data-label="Why the app needs it">So you can restore a deleted recipe or undo your last edit</td><td data-label="Where it is sent">Not sent</td></tr>
     <tr><td data-label="Information">A "fingerprint" of each imported recipe (a short code made from its ingredients and steps)</td><td data-label="Why the app needs it">To warn you before saving a recipe you already have</td><td data-label="Where it is sent">Not sent</td></tr>
     <tr><td data-label="Information">A problem report, only if the app closes unexpectedly: the time, app version, phone model, Android version and technical error details (no recipes)</td><td data-label="Why the app needs it">So you can choose to send it to us to help fix the problem</td><td data-label="Where it is sent">Not sent by the app. Kept only on your phone until the next unexpected close replaces it. You can copy it and send it to us yourself.</td></tr>
   </tbody>
@@ -95,10 +97,13 @@
   <li>The app only reads the page. It does not send your recipes or any personal information to the website.</li>
 </ul>
 
+<h2 id="shared">Sharing a recipe into Recipearl</h2>
+<p>You can share text, an email, a social media post or a photo from another app to Recipearl using Android's Share menu. Recipearl receives only what you chose to share, and you review the recipe before it is saved. If what you share contains a recipe web address, the app reads that page as described in <a href="#internet">Saving recipes from websites</a>.</p>
+
 <h2 id="files">Backups and importing files</h2>
 <ul>
-  <li><strong>Backup:</strong> when you choose Backup, the app saves one file containing all your recipes (including Recently Deleted), their photos and your shopping list. You choose where to save it, for example your phone's storage or a cloud service such as Google Drive. If you save it to a cloud service, that service's privacy policy applies. The backup file is not encrypted, so keep it somewhere safe.</li>
-  <li><strong>Restore and import:</strong> the app reads only the file you pick, such as a Recipearl backup or a recipe file exported from another recipe app.</li>
+  <li><strong>Backup:</strong> when you choose Backup, the app saves one file containing all your recipes (including Deleted Recipes), their photos and your shopping list. You choose where to save it, for example your phone's storage or a cloud service such as Google Drive. If you save it to a cloud service, that service's privacy policy applies. The backup file is not encrypted, so keep it somewhere safe.</li>
+  <li><strong>Restore and import:</strong> the app reads only the file you pick, such as a Recipearl backup or a recipe file exported from another recipe app (for example, a Copy Me That export file).</li>
   <li>The app turns off Android's automatic cloud backup, so the app does not copy your recipes anywhere on its own. On some phones with Android 12 or newer, Android may still copy app data, including your recipes, directly to a new phone when you transfer to it during setup. This happens between your own phones and is not sent to us. Make your own backup before uninstalling the app or changing phones.</li>
 </ul>
 
@@ -107,7 +112,7 @@
   <li><strong>Search Web:</strong> if you choose to look up a word from a recipe, the app opens your phone's web search (for example the Google app or your browser) with that word. That app handles the search under its own privacy terms. The app itself sends nothing.</li>
   <li><strong>Text tools:</strong> when you highlight text, Android can also offer tools from other apps, such as Translate. If you choose one, that app receives the highlighted text under its own privacy terms.</li>
   <li><strong>Print / PDF:</strong> printing uses Android's print service, and the printer or PDF option you choose.</li>
-  <li><strong>Sharing:</strong> if you tap Share on your shopping list, or on the "reading details" of a photo, Android's Share menu opens and only the app you choose receives that text.</li>
+  <li><strong>Sharing:</strong> if you tap Share on a recipe, Android's Share menu opens and only the app you choose receives the recipe text, its photo if you choose to include it, and your notes only if you choose to include them. Copy Recipe Text copies the recipe to your phone's clipboard, so you can paste it where you like. Sharing your shopping list, or the "reading details" of a photo, works the same way.</li>
 </ul>
 
 <h2 id="photo">Read from Photo</h2>
@@ -128,14 +133,14 @@
 <h2 id="third-parties">Third parties</h2>
 <p>We do not receive your recipes, and the app does not send us personal information. If you email us, we receive only what you choose to send. We do not sell or rent any information. Recipearl does not include its own advertising, analytics or crash-reporting systems. Google's components may collect technical diagnostic information as described in this policy. The only outside parties involved are Google (for Google Play and the ML Kit text reader, described in <a href="#photo">Read from Photo</a>) and the ones you choose to use: the recipe websites you save from, the place you save backups to, and the other apps described above. When you read a recipe from a website, Recipearl opens that page like a browser would, so that website (and anything the page itself loads) can see the visit, just as if you opened it in your browser.</p>
 <ul>
-  <li><strong>Google Play:</strong> when you download or update the app, or when the app checks your purchases with Google Play, Google handles that under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. The Google Play Billing Library that Recipearl uses for these checks includes a Google diagnostics component, which may send Google technical information about how the checks work. We have not yet been able to verify exactly what diagnostic information it sends. We will update this policy when we have.</li>
+  <li><strong>Google Play:</strong> when you download or update the app, or when you buy, renew or cancel Premium, or when the app checks your purchases with Google Play, Google handles that under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. The Google Play Billing Library that Recipearl uses for these checks includes a Google diagnostics component, which may send Google technical information about how the checks work. We have not yet been able to verify exactly what diagnostic information it sends. We will update this policy when we have. Payments are made to Google Play, and Recipearl does not receive your payment card details.</li>
   <li><strong>Our website</strong>, including this page, is hosted by GitHub Pages (GitHub, Inc.). Like any website host, GitHub handles basic connection details, such as your IP address, to deliver pages, under the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</li>
 </ul>
 
 <h2 id="retention">Keeping and deleting your information</h2>
 <ul>
   <li>Your recipes stay on your phone until you delete them.</li>
-  <li>Deleted recipes go to <strong>Recently Deleted</strong> first. From there you can restore them, or delete them forever, which also removes their photos.</li>
+  <li>Deleted recipes go to <strong>Deleted Recipes</strong> first. From there you can restore them, or delete them forever, which also removes their photos.</li>
   <li>To delete everything the app stored, uninstall the app, or clear its storage in your phone's settings (<em>Settings &rarr; Apps &rarr; Recipearl &rarr; Storage &rarr; Clear storage</em>; the exact names can vary by phone). Backup files you saved are kept until you delete them yourself.</li>
   <li>Because we do not receive your recipes, there is nothing for us to delete on our side. If you emailed us a problem report or a question, you can ask us to delete that email.</li>
 </ul>
