@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#fef5e4">
-<title>Recipearl Recipe Manager for Android | Save Recipes</title>
+<title>Recipearl Recipe Manager and Meal Planner for Android</title>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -14,7 +14,7 @@
    "@id": "https://lippyroboticslabs.com/recipearl/#app",
    "name": "Recipearl",
    "alternateName": "Recipearl Recipe Manager",
-   "description": "Recipearl is a free recipe manager for Android. Save recipes from websites and photos, plan meals, make shopping lists and keep your collection on your phone.",
+   "description": "Recipearl is a free, ad-free recipe manager and meal planner for Android. Save recipes from websites and photos, plan meals, make shopping lists and keep your collection on your phone.",
    "operatingSystem": "Android",
    "applicationCategory": "LifestyleApplication",
    "inLanguage": "en",
@@ -48,7 +48,7 @@
      "name": "Is Recipearl free?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Recipearl is free on Google Play, with every core feature. You can save up to 20 recipes and plan meals for this week and next week. There's no account and no ads."
+      "text": "Yes. Recipearl is free on Google Play, with every core feature. You can save up to 20 recipes and plan meals for this week and next week. There's no account, and no ads in Free or Premium."
      }
     },
     {
@@ -56,7 +56,7 @@
      "name": "What does Premium add?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Unlimited recipes, unlimited meal planning ahead, and the gold Premium crown in your app. Everything else is the same in Free and Premium."
+      "text": "Unlimited recipes and meal planning ahead, saved meal plans you can reuse, edit and duplicate, copy and paste for meals and whole days, Share This Week, more print layouts for your week, the Measurement Converter, and the gold Premium crown. Everything else is the same in Free and Premium, and neither has ads."
      }
     },
     {
@@ -80,7 +80,7 @@
      "name": "What happens to my recipes if Premium ends?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "They stay yours. You can still open, edit, print, share, back up and restore every recipe, even a backup with more than 20 recipes, and your meal plans stay where they are. Only adding new recipes past 20 and planning beyond next week need Premium."
+      "text": "They stay yours. You can still open, edit, print, share, back up and restore every recipe, even a backup with more than 20 recipes, and your meal plans stay where they are. You can still view, rename, print and delete your saved meal plans. Only adding new recipes past 20, planning beyond next week and the other Premium tools need Premium."
      }
     },
     {
@@ -128,7 +128,7 @@
      "name": "How do I get help?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Watch Help & Tutorials in the app, visit the Support page, or email lippytechlabs@gmail.com."
+      "text": "Watch Help & Tutorials in the app, visit the Support page, tap More, then Send Feedback, or email lippytechlabs@gmail.com."
      }
     }
    ]
@@ -136,13 +136,13 @@
  ]
 }
 </script>
-<meta name="description" content="Recipearl is a free recipe manager for Android. Save recipes from websites and photos, plan meals, make shopping lists and keep your collection on your phone.">
+<meta name="description" content="Recipearl is a free, ad-free recipe manager and meal planner for Android. Save recipes from websites and photos, plan meals, make shopping lists and keep your collection on your phone.">
 <link rel="canonical" href="https://lippyroboticslabs.com/recipearl/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lippyroboticslabs.com/recipearl/">
 <meta property="og:site_name" content="Lippy Tech Labs">
 <meta property="og:title" content="Recipearl: Your recipes. Your kitchen. Your way.">
-<meta property="og:description" content="Free recipe manager for Android. Save recipes from websites and photos, plan meals and make shopping lists. Your collection stays on your phone. No account, no ads.">
+<meta property="og:description" content="Free recipe manager and meal planner for Android. Save recipes from websites and photos, plan meals and make shopping lists. Your collection stays on your phone. No account, no ads.">
 <meta property="og:image" content="https://lippyroboticslabs.com/recipearl/og-recipearl.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -393,6 +393,11 @@ section[id]{scroll-margin-top:84px}
 .compare td.p b{color:#F3D99B}
 .plan.free li::before,.yours li::before,.row li::before{border-color:#8FD18F}
 }
+
+.slogan{font:700 clamp(1.15rem,2vw,1.4rem)/1.4 var(--head);color:var(--plum);margin:0 0 12px;max-width:34ch;text-wrap:balance}
+.noads{font:800 clamp(1.2rem,2.3vw,1.5rem)/1.4 var(--head);color:var(--red);margin-top:10px}
+.compare tr.grp th{font:800 1.02rem var(--head);color:var(--plum);background:#F6EBDD;padding-top:15px}
+@media (prefers-color-scheme:dark){.slogan{color:#E6B8EA}.noads{color:#F59AA0}.compare tr.grp th{color:#E6B8EA;background:#241A17}}
 </style>
 </head>
 <body>
@@ -406,6 +411,7 @@ section[id]{scroll-margin-top:84px}
 <section class="hero"><div class="wrap hero-in">
 <div>
 <h1><span class="kicker">Recipearl Recipe Manager for Android</span>Your recipes.<br>Your kitchen.<br><span>Your way.</span></h1>
+<p class="slogan">Smart enough to help. Simple enough to enjoy.</p>
 <p class="lead">Save recipes from websites, photos and family cards. Organize them, shop from them, share them, and cook from a clear, easy-to-read page.</p>
 <div class="cta" id="get"><a class="play" href="https://play.google.com/store/apps/details?id=com.lippyrobotics.recipearl" rel="noopener"><img src="/recipearl/google-play-badge-white.png" alt="Get it on Google Play" width="732" height="240"></a><a class="btn btn-line" href="#premium">Free and Premium</a></div>
 <p class="avail"><i aria-hidden="true"></i>Free on Google Play now. Premium is optional.</p>
@@ -460,14 +466,14 @@ section[id]{scroll-margin-top:84px}
 <div><svg viewBox="0 0 46 46"><rect width="46" height="46" rx="14" fill="#FFDAD5"/><text x="23" y="31" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="22" fill="#B3121B">Aa</text></svg><b>Easy to read</b><span>Large, clear text in light or dark mode, made with accessibility in mind from day one.</span></div>
 <div><svg viewBox="0 0 46 46"><rect width="46" height="46" rx="14" fill="#D6EED3"/><path d="M16 22v-4a7 7 0 0 1 14 0v4M14 22h18v12H14z" stroke="#2E6B31" stroke-width="2.6" fill="none"/></svg><b>Your collection stays with you</b><span>No account and no ads. Recipes are kept on your phone, and you choose where backups go.</span></div>
 <div><svg viewBox="0 0 46 46"><rect width="46" height="46" rx="14" fill="#F6D9F5"/><path d="M14 30l4-12 6 8 4-5 5 9z" stroke="#6A2C6E" stroke-width="2.4" fill="none"/><circle cx="30" cy="16" r="3" fill="#6A2C6E"/></svg><b>Reads recipe cards</b><span>Take a photo of a recipe card or cookbook page. It's read on your phone, and you check every line.</span></div>
-<div><svg viewBox="0 0 46 46"><rect width="46" height="46" rx="14" fill="#FFF0C7"/><path d="M23 13l9 4v7c0 6-4 9-9 11-5-2-9-5-9-11v-7z" stroke="#B88A18" stroke-width="2.4" fill="none"/></svg><b>Gentle safety nets</b><span>Duplicate warnings, Deleted Recipes and Undo Last Edit make mistakes easy to fix.</span></div>
+<div><svg viewBox="0 0 46 46"><rect width="46" height="46" rx="14" fill="#FFF0C7"/><path d="M23 13l9 4v7c0 6-4 9-9 11-5-2-9-5-9-11v-7z" stroke="#B88A18" stroke-width="2.4" fill="none"/></svg><b>Gentle safety nets</b><span>Find Duplicates, duplicate warnings, Deleted Recipes and Undo Last Edit make mistakes easy to fix.</span></div>
 <div><svg viewBox="0 0 46 46"><rect width="46" height="46" rx="14" fill="#FFDAD5"/><path d="M14 18h18l-2 14H16zM18 18a5 5 0 0 1 10 0" stroke="#B3121B" stroke-width="2.4" fill="none"/></svg><b>From recipe to grocery list</b><span>Add ingredients in one tap, untick what you have, and check items off in the store.</span></div>
 <div><svg viewBox="0 0 46 46"><rect width="46" height="46" rx="14" fill="#D6EED3"/><path d="M23 33s-9-5-9-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6-9 11-9 11z" stroke="#2E6B31" stroke-width="2.4" fill="none"/></svg><b>Made with care</b><span>Built by a small independent developer who reads every message.</span></div>
 </div></div></section>
 
 <section class="sec" style="padding-top:20px"><div class="wrap">
 <div class="row"><div><h3>Save a recipe in seconds</h3><p>Found something delicious? Tap Share in your browser and choose Recipearl. It reads the page and fills in the ingredients, steps and photo. You check it, then tap Save.</p>
-<ul><li>Works with many recipe websites</li><li>Also saves recipes from shared text, emails and social posts</li><li>Reads printed recipes and cookbook pages from a photo, on your phone</li><li>Lets you review and edit before anything is saved</li><li>Warns you before saving a recipe you already have</li></ul></div>
+<ul><li>Works with many recipe websites</li><li>Also saves recipes from shared text, emails and social posts</li><li>Reads printed recipes and cookbook pages from a photo, on your phone</li><li>Lets you review and edit before anything is saved</li><li>Warns you before saving a recipe you already have</li><li>Keeps the original pasted text, and warns you if part of a pasted recipe looks missing</li><li>Marks lines from a photo that look doubtful, so you can compare them with your photo. Not every mistake is marked, so check the whole recipe</li><li>Offers &ldquo;Did you mean&hellip;?&rdquo; cooking-word suggestions, offline. Nothing changes until you tap Use This</li><li>Handwriting, especially cursive, is harder to read. Expect to fix more lines, or type the recipe in</li></ul></div>
 <div class="art"><figure class="phone"><picture><source srcset="/recipearl/img/rp-shot-photo-import-dark.webp" media="(prefers-color-scheme: dark)"><img src="/recipearl/img/rp-shot-photo-import-light.webp" alt="Review Recipe screen after reading a recipe card from a photo" width="600" height="1267" loading="lazy"></picture></figure></div></div>
 <div class="row"><div class="art"><figure class="phone"><picture><source srcset="/recipearl/img/rp-shot-addtolist-dark.webp" media="(prefers-color-scheme: dark)"><img src="/recipearl/img/rp-shot-addtolist-light.webp" alt="Add to Shopping List window for Lemon Herb Chicken" width="600" height="1267" loading="lazy"></picture></figure></div>
 <div><h3>From recipe to shopping list</h3><p>Untick what you already have, add the rest in one tap, and check items off as you shop. Changing the list doesn't change your recipes.</p></div></div>
@@ -494,7 +500,9 @@ section[id]{scroll-margin-top:84px}
 <div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#FFDAD5"/><path d="M13 16h14v10H13zM16 16v-4h8v4M16 26v3h8v-3" stroke="#B3121B" stroke-width="2.4" fill="none"/></svg><div><b>Print or PDF</b><span>A clean page for the kitchen.</span></div></div>
 <div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#D6EED3"/><path d="M14 20a6 6 0 1 1 2 4.5M14 26v-6h6" stroke="#2E6B31" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg><div><b>Deleted Recipes and Undo</b><span>Mistakes are easy to fix.</span></div></div>
 <div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#F6D9F5"/><path d="M20 11v13M14 19l6 6 6-6M12 29h16" stroke="#6A2C6E" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg><div><b>Import from another app</b><span>Recipe export files (ZIP).</span></div></div>
-<div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#D6EED3"/><rect x="11" y="13" width="18" height="16" rx="3" stroke="#2E6B31" stroke-width="2.4" fill="none"/><path d="M11 18h18M16 10v5M24 10v5" stroke="#2E6B31" stroke-width="2.4" stroke-linecap="round"/></svg><div><b>Meal planning</b><span>Plan this week and next.</span></div></div>
+<div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#D6EED3"/><rect x="11" y="13" width="18" height="16" rx="3" stroke="#2E6B31" stroke-width="2.4" fill="none"/><path d="M11 18h18M16 10v5M24 10v5" stroke="#2E6B31" stroke-width="2.4" stroke-linecap="round"/></svg><div><b>Meal planning</b><span>Swipe between weeks and pick recipes by photo.</span></div></div>
+<div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#FFF0C7"/><path d="M12 28V12h16v16zM16 12v5M20 12v8M24 12v5" stroke="#8A6410" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Measurements</b><span>US, UK Imperial or Metric.</span></div></div>
+<div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#F6D9F5"/><path d="M11 14h18v12H11zM11 14l9 7 9-7" stroke="#6A2C6E" stroke-width="2.4" fill="none" stroke-linejoin="round"/></svg><div><b>Send Feedback</b><span>Tell us what you think, from More.</span></div></div>
 <div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#FFDAD5"/><path d="M12 14h7l2 3h7v11H12z" stroke="#B3121B" stroke-width="2.4" fill="none" stroke-linejoin="round"/></svg><div><b>Personal Collections</b><span>As many as you like.</span></div></div>
 <div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#FFF0C7"/><path d="M16 14l10 6-10 6z" fill="#B88A18"/></svg><div><b>Help &amp; Tutorials</b><span>Short how-to videos, no internet needed.</span></div></div>
 </div></div></section><section class="sec priv" id="privacy"><div class="wrap priv-in">
@@ -510,6 +518,7 @@ section[id]{scroll-margin-top:84px}
 <section class="sec plans" id="premium"><div class="wrap">
 <h2>Free and Premium</h2>
 <p class="motto">Free is a great recipe manager. Premium is your complete personal kitchen companion.</p>
+<p class="noads">Your kitchen. Your recipes. No ads. Ever.</p>
 <div class="plan-row">
 <div class="plan free">
 <h3>Free</h3>
@@ -518,15 +527,18 @@ section[id]{scroll-margin-top:84px}
 <p class="lead2">Every core feature, including:</p>
 <ul>
 <li>Save up to 20 recipes</li>
-<li>Import from websites, shared text, emails, social posts, photos of printed recipes and recipe export files from other apps</li>
-<li>Review and edit recipes before saving</li>
+<li>Import from websites, pasted or shared text, emails, social posts, photos of recipes and recipe export files from other apps</li>
+<li>Review and edit recipes before saving, with the original pasted text and doubtful lines marked to check</li>
+<li>&ldquo;Did you mean&hellip;?&rdquo; cooking-word suggestions that never change anything by themselves</li>
 <li>Cooking mode with step timers and serving sizes</li>
-<li>Shopping lists</li>
+<li>Show recipes in US, UK Imperial or Metric</li>
+<li>Meal planning for this week and next week, with swipe between weeks</li>
+<li>Print your week, with Large print</li>
+<li>Shopping lists, with combined amounts from your meal plan</li>
 <li>Your own recipe ratings, search, categories and unlimited Personal Collections</li>
-<li>Meal planning for this week and next week</li>
 <li>Share recipes with photos, print or save as PDF</li>
 <li>Backup and restore</li>
-<li>Deleted Recipes recovery, Undo Last Edit and duplicate warnings</li>
+<li>Find Duplicates, Deleted Recipes recovery, Undo Last Edit and duplicate warnings</li>
 <li>Help &amp; Tutorials, and it works offline</li>
 </ul>
 <div class="go"><a class="play" href="https://play.google.com/store/apps/details?id=com.lippyrobotics.recipearl" rel="noopener"><img src="/recipearl/google-play-badge-white.png" alt="Get it on Google Play" width="732" height="240"></a></div>
@@ -543,6 +555,10 @@ section[id]{scroll-margin-top:84px}
 <div><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="6" y="8" width="24" height="21" rx="4" stroke="#D9B26F" stroke-width="2.4" fill="none"/><path d="M6 14h24M12 5v6M24 5v6" stroke="#D9B26F" stroke-width="2.4" stroke-linecap="round"/></svg><b>Unlimited meal planning</b><span>Plan as far ahead as you like.</span></div>
 </div>
 <ul>
+<li><b>Saved meal plans.</b> Save, reuse, edit and duplicate your weekly plans.</li>
+<li><b>Copy and paste</b> a meal or a whole day.</li>
+<li><b>Share This Week</b> and more print layouts for your week.</li>
+<li><b>Measurement Converter</b> and Convert one amount: cups, grams, ounces and oven temperatures.</li>
 <li><b>The gold Premium crown.</b> Our thank-you for supporting Recipearl, shown in your app.</li>
 <li>Still no ads, and still no account.</li>
 </ul>
@@ -559,7 +575,8 @@ section[id]{scroll-margin-top:84px}
 <li>You can still print, share, back up and restore your recipes</li>
 <li>Backups restore even if they have more than 20 recipes</li>
 <li>Your meal plans stay where they are</li>
-<li>Only adding new recipes past 20, and planning meals beyond next week, need Premium</li>
+<li>Your saved meal plans stay too: you can still view, rename, print and delete them</li>
+<li>Only adding new recipes past 20, planning meals beyond next week and the other Premium tools need Premium</li>
 </ul></div>
 </div>
 <div class="compare">
@@ -567,14 +584,34 @@ section[id]{scroll-margin-top:84px}
 <caption>Compare Free and Premium</caption>
 <thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col" class="p"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M5 24 3 9l9.5 7L20 4l7.5 12L37 9l-2 15z" fill="#B88A18"/><rect x="5" y="24" width="30" height="4" rx="1.6" fill="#B88A18"/><circle cx="3" cy="8" r="2.6" fill="#B88A18"/><circle cx="20" cy="3.4" r="2.6" fill="#B88A18"/><circle cx="37" cy="8" r="2.6" fill="#B88A18"/></svg>Premium</th></tr></thead>
 <tbody>
+<tr class="grp"><th scope="colgroup" colspan="3">Recipes</th></tr>
 <tr><th scope="row">Recipes you can save</th><td>Up to 20</td><td class="p"><b>Unlimited</b></td></tr>
-<tr><th scope="row">Meal planning</th><td>This week and next week</td><td class="p"><b>Unlimited, plan ahead</b></td></tr>
-<tr><th scope="row">Import from websites, text, photos and export files</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
-<tr><th scope="row">Cooking mode, step timers and servings</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
-<tr><th scope="row">Shopping lists</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">Add from websites, text, photos and export files</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">Doubtful lines marked, and &ldquo;Did you mean&hellip;?&rdquo; suggestions</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
 <tr><th scope="row">Collections, categories, search and ratings</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
-<tr><th scope="row">Share, print and PDF</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
-<tr><th scope="row">Backup, restore and safety nets</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">Find Duplicates, Deleted Recipes and Undo</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
+<tr class="grp"><th scope="colgroup" colspan="3">Cooking and measurements</th></tr>
+<tr><th scope="row">Cooking mode, step timers and servings</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">Show in US, UK Imperial or Metric</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">Convert one amount</th><td>No</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">Measurement Converter</th><td>No</td><td class="p yes">Included</td></tr>
+<tr class="grp"><th scope="colgroup" colspan="3">Meal planning</th></tr>
+<tr><th scope="row">Plan this week and next week</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">Plan further ahead</th><td>No</td><td class="p"><b>Unlimited</b></td></tr>
+<tr><th scope="row">Servings and measurements for each meal</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">Print your week, with Large print</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">More print layouts for your week</th><td>No</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">Save and reuse meal plans</th><td>No</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">Edit and duplicate saved meal plans</th><td>No</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">Copy and paste meals and whole days</th><td>No</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">Share This Week</th><td>No</td><td class="p yes">Included</td></tr>
+<tr class="grp"><th scope="colgroup" colspan="3">Shopping list</th></tr>
+<tr><th scope="row">Add ingredients and your own items</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">Combined amounts from your meal plan</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
+<tr class="grp"><th scope="colgroup" colspan="3">Print, share and back up</th></tr>
+<tr><th scope="row">Print and save as PDF, share recipes</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
+<tr><th scope="row">Back up and restore</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
+<tr class="grp"><th scope="colgroup" colspan="3">Membership</th></tr>
 <tr><th scope="row">Help &amp; Tutorials, works offline</th><td class="yes">Included</td><td class="p yes">Included</td></tr>
 <tr><th scope="row">Account needed</th><td>No</td><td class="p">No</td></tr>
 <tr><th scope="row">Ads</th><td>None</td><td class="p">None</td></tr>
@@ -588,16 +625,16 @@ section[id]{scroll-margin-top:84px}
 <section class="sec" id="faq" style="padding-top:60px"><div class="wrap">
 <h2>Questions</h2>
 <div class="faq-list">
-<details open><summary>Is Recipearl free?</summary><p>Yes. Recipearl is free on Google Play, with every core feature. You can save up to 20 recipes and plan meals for this week and next week. There's no account and no ads.</p></details>
-<details><summary>What does Premium add?</summary><p>Unlimited recipes, unlimited meal planning ahead, and the gold Premium crown in your app. Everything else is the same in Free and Premium.</p></details>
+<details open><summary>Is Recipearl free?</summary><p>Yes. Recipearl is free on Google Play, with every core feature. You can save up to 20 recipes and plan meals for this week and next week. There's no account, and no ads in Free or Premium.</p></details>
+<details><summary>What does Premium add?</summary><p>Unlimited recipes and meal planning ahead, saved meal plans you can reuse, edit and duplicate, copy and paste for meals and whole days, Share This Week, more print layouts for your week, the Measurement Converter, and the gold Premium crown. Everything else is the same in Free and Premium, and neither has ads.</p></details>
 <details><summary>How much is Premium?</summary><p>In the US, Premium is $9.99 for your first year if you're an eligible new subscriber, then $14.99 a year. It renews automatically each year. Google Play shows the price in your own currency before you pay.</p></details>
 <details><summary>How do I cancel?</summary><p>Anytime, in Google Play: open the Play Store app, tap your profile picture, then Payments &amp; subscriptions, then Subscriptions. The exact names can vary by phone. Premium stays on until the end of the year you paid for.</p></details>
-<details><summary>What happens to my recipes if Premium ends?</summary><p>They stay yours. You can still open, edit, print, share, back up and restore every recipe, even a backup with more than 20 recipes, and your meal plans stay where they are. Only adding new recipes past 20 and planning beyond next week need Premium.</p></details>
+<details><summary>What happens to my recipes if Premium ends?</summary><p>They stay yours. You can still open, edit, print, share, back up and restore every recipe, even a backup with more than 20 recipes, and your meal plans stay where they are. You can still view, rename, print and delete your saved meal plans. Only adding new recipes past 20, planning beyond next week and the other Premium tools need Premium.</p></details>
 <details><summary>Do I need an account?</summary><p>No. Your recipes are stored on your phone. Payments are handled by Google Play, and Recipearl doesn't receive your card details.</p></details>
 <details><summary>Can I use it offline?</summary><p>Yes. Your saved recipes, shopping list, meal plans and reading recipes from photos all work without internet. Saving a recipe from a website needs a connection.</p></details><details><summary>How well does Recipearl read recipes from photos?</summary><p>Recipearl works best with clear, printed recipes. Handwritten recipes, especially cursive, may require manual corrections. Use good lighting, keep the page as flat as possible, and always double-check ingredient quantities.</p><p>Photos are read on your phone. Lines that look doubtful are marked ⚠, so you can compare them with your photo and fix them before you save. Not every mistake is marked, so please check the whole recipe.</p></details>
 <details><summary>Can I bring recipes from another app?</summary><p>Yes. Recipearl can import ZIP recipe export files from other recipe apps, and it shows you what it found before anything is saved.</p></details>
 <details><summary>What happens when I get a new phone?</summary><p>Make a backup, then choose Restore from Backup on the new phone. Restoring adds recipes you don't already have.</p></details>
-<details><summary>How do I get help?</summary><p>Watch Help &amp; Tutorials in the app, visit the <a href="/recipearl/support.html">Support page</a>, or email lippytechlabs@gmail.com.</p></details>
+<details><summary>How do I get help?</summary><p>Watch Help &amp; Tutorials in the app, visit the <a href="/recipearl/support.html">Support page</a>, tap More, then Send Feedback, or email lippytechlabs@gmail.com.</p></details>
 </div></div></section>
 <section class="final"><div class="wrap"><h2>Bring your recipes home</h2><p>Free to download on Google Play. Start with up to 20 recipes, and upgrade to Premium whenever you're ready.</p><a class="play" href="https://play.google.com/store/apps/details?id=com.lippyrobotics.recipearl" rel="noopener"><img src="/recipearl/google-play-badge-white.png" alt="Get it on Google Play" width="732" height="240"></a></div></section>
 </main><footer class="foot"><div class="wrap">
